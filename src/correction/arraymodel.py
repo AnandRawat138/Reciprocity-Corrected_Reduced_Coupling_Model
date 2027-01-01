@@ -21,20 +21,54 @@ def snapshots(op, nf=160, seed=0, smax=1.2):
     X = torch.stack([c % nx, c//nx % ny, c//(ny*nx)], 1).double(); X = X - X.mean(0); ph = torch.exp(-1j*op.kh*((X+0j)@D.T)); F = torch.cat([ph*p[:, a] for a in range(3)]); return F/F.norm(dim=0)
 
 
+class TwoGridInverse:
+    """Symmetric element inverse on mesh h/2 from the exact inverse on mesh h. Cells of h are unions of eight cells of h/2, so the mesh-h Galerkin matrix is
+    exactly P^T A P (P orthonormal prolongation). M = P (P^T A P)^-1 P^T + H (H^T A_loc H)^-1 H^T, H: the 7 x 3 fluctuations inside one parent cell, A_loc: that cell alone."""
+    def __init__(s, op, coarse, inv):
+        nz, ny, nx = op.n; c = coarse.cells; cz, cy, cx = coarse.n; z, y, x = c//(cy*cx), c//cx % cy, c % cx; pos = torch.full((op.mask.numel(),), -1, device=op.dev); pos[op.cells] = torch.arange(len(op.cells), device=op.dev)
+        s.ix = torch.stack([pos[((2*z+a)*ny+2*y+b)*nx+2*x+d] for a in (0, 1) for b in (0, 1) for d in (0, 1)]); assert (s.ix >= 0).all() and 8*len(c) == len(op.cells); s.nc = len(op.cells); s.Dc = inv
+        q = torch.linalg.qr(torch.cat([torch.ones(8, 1, dtype=torch.float64), torch.randn(8, 8, generator=torch.Generator().manual_seed(0), dtype=torch.float64)], 1))[0]; s.h = q[:, 1:8].to(op.dev).to(op.dtype)
+        A = op.dense(s.ix[:, 0]); H = torch.block_diag(s.h, s.h, s.h); u = torch.unique(torch.view_as_real(op.inv), dim=0); assert len(u) == 1, "one material per element"; L = torch.linalg.inv(H.T@A@H); s.L = (L+L.T)/2
+    def __call__(s, y):     # (elements, 3 N_f, m)
+        e, _, m = y.shape; n = s.ix.shape[1]; v = y.reshape(e, 3, s.nc, m)[:, :, s.ix]                  # e,3,8,n,m
+        a = torch.einsum("ij,ejm->eim", s.Dc, (v.sum(2)/8**.5).reshape(e, 3*n, m)).reshape(e, 3, 1, n, m)/8**.5
+        f = torch.einsum("kp,eckjm->ecpjm", s.h, v).permute(0, 3, 4, 1, 2).reshape(-1, 21); f = (f@s.L).reshape(e, n, m, 3, 7).permute(0, 3, 4, 1, 2); b = torch.einsum("kp,ecpjm->eckjm", s.h, f)
+        o = torch.empty_like(y).reshape(e, 3, s.nc, m); o[:, :, s.ix] = a+b; return o.reshape(e, -1, m)
+
+
+class CompactInverse:
+    """Symmetric approximation of an element inverse from K response modes U (K >> r):
+    M = C + (I - C A) X (I - A C),  C = U (U^T A U)^-1 U^T,  X = diag(chi).  Exact on span(A U); storage O(N_el K) instead of O(N_el^2)."""
+    def __init__(s, op, U, smooth=None):
+        s.sm = smooth; s.U = U; s.G = op.A(U); E = U.T@s.G; s.Ei = torch.linalg.inv(((E+E.T)/2).to(torch.complex128)).to(U.dtype); s.x = (1/op.inv).repeat(3)
+    def __call__(s, y):      # y: (elements, N_el, m)
+        c = s.Ei@(s.U.T@y); z = y-s.G@c; z = s.sm(z) if s.sm else s.x[:, None]*z; return s.U@(c+s.Ei@(-(s.G.T@z))) + z
+
+
+def element_solve(op, F, tol=1e-4, block=32, M=None):
+    """responses A_t^-1 F without forming the element matrix"""
+    M = M or (lambda r: (1/op.inv).repeat(3)[:, None]*r); return torch.cat([cocg(op, F[:, i:i+block], M, None, steps=150, floor=tol)[1] for i in range(0, F.shape[1], block)], 1)
+
+
 class Library:
     """patterns: list of (H,P,P) contrast arrays; n: largest array side; r: modes per element."""
-    def __init__(s, patterns, kh, n, r, kern=None, dev="cuda", dtype=torch.complex64):
-        H, P, _ = patterns[0].shape; s.H, s.P, s.n, s.kh, s.pat, s.dtype = H, P, n, kh, patterns, dtype; s.kern = kernel_octant(kh, H, n*P, n*P) if kern is None else kern; k0 = s.kern[:, :, :P, :P]
-        s.ops = [VIE3(torch.from_numpy(c).to(dev), kh, dtype, kern=k0) for c in patterns]; s.inv = []; Y = []
-        for o in s.ops: I = torch.linalg.inv(o.dense()); s.inv.append((I+I.T)/2); Y.append(s.inv[-1]@snapshots(o).to(dtype))
-        big = VIE3(torch.ones((H, n*P, n*P), dtype=dtype, device=dev), kh, dtype, kern=s.kern); s.hat = big.hat; s.size = big.size; del big
+    def __init__(s, patterns, kh, n, r, kern=None, K=None, nf=None, twogrid=False, refl=None, refl_coarse=None, dev="cuda", dtype=torch.complex64):
+        H, P, _ = patterns[0].shape; s.H, s.P, s.n, s.kh, s.pat, s.dtype = H, P, n, kh, patterns, dtype; s.kern = kernel_octant(kh, H, n*P, n*P) if kern is None else kern; k0 = s.kern[:, :, :P, :P]; s.refl = refl; rf = None if refl is None else refl[:, :, :P, :P]   # refl: half-space below the elements; everything else is unchanged because K_r depends on the lateral lag only
+        s.ops = [VIE3(torch.from_numpy(c).to(dev), kh, dtype, kern=k0, refl=rf) for c in patterns]; s.inv = []; Y = []
+        for o in s.ops:
+            if K is None and not twogrid: I = torch.linalg.inv(o.dense()); s.inv.append((I+I.T)/2); Y.append(s.inv[-1]@snapshots(o, nf or 160).to(dtype))
+            elif twogrid:     # patterns are given on mesh h/2
+                c = o.chi[::2, ::2, ::2]; oc = VIE3(c, 2*kh, dtype, refl=None if refl is None else refl_coarse[:, :, :P//2, :P//2], kern=kernel_octant(2*kh, H//2, P//2, P//2) if not s.inv else kc); kc = oc.kern; I = torch.linalg.inv(oc.dense()); g = TwoGridInverse(o, oc, (I+I.T)/2)
+                Y.append(element_solve(o, snapshots(o, nf or 160).to(dtype), M=lambda r: g(r[None])[0])); s.inv.append(CompactInverse(o, s._orth(Y[-1], K), g) if K else g)
+            else: Y.append(element_solve(o, snapshots(o, nf or 160).to(dtype))); s.inv.append(CompactInverse(o, s._orth(Y[-1], K)))
+        s.big = VIE3(torch.ones((H, n*P, n*P), dtype=dtype, device=dev), kh, dtype, kern=s.kern, refl=refl); s.hat = s.big.hat; s.size = s.big.size
         s.V = [s._orth(y, r) for y in Y]
         s._table(r)
     def _orth(s, y, r): return torch.linalg.svd(y.to(torch.complex128), full_matrices=False)[0][:, :r].to(s.dtype)
     def _fields(s):
         for o, v in zip(s.ops, s.V):
             for g in o.full(v):
-                h = torch.fft.fftn(g, s=s.size, dim=(1, 2, 3)); y = torch.stack([s.hat[a]*h[0]+s.hat[b]*h[1]+s.hat[d]*h[2] for a, b, d in IDX]); yield torch.fft.ifftn(y, dim=(1, 2, 3))[:, :s.H].reshape(3, s.H, 2*s.n, s.P, 2*s.n, s.P)
+                yield s.big.conv(g[None])[0].reshape(3, s.H, 2*s.n, s.P, 2*s.n, s.P)
     def _table(s, r):
         nl, n = len(s.V), s.n; s.r = r; G = torch.cat([o.full(v) for o, v in zip(s.ops, s.V)]); T = torch.empty(nl*r, nl*r, 2*n, 2*n, dtype=s.dtype, device=G.device)
         for q, f in enumerate(s._fields()): T[:, q] = -torch.einsum("gczyx,czuyvx->guv", G, f)
@@ -53,7 +87,7 @@ class Library:
 class Layout:
     """one array: ty (n,n) integer types"""
     def __init__(s, lib, ty, coarse=True):
-        n, P, H = len(ty), lib.P, lib.H; s.lib = lib; s.n = n; s.op = op = VIE3(torch.from_numpy(lib.chi(ty)).to(lib.hat.device), lib.kh, lib.dtype, kern=lib.kern[:, :, :n*P, :n*P], hat=lib.hat if n == lib.n else None); dev = op.dev
+        n, P, H = len(ty), lib.P, lib.H; s.lib = lib; s.n = n; s.op = op = VIE3(torch.from_numpy(lib.chi(ty)).to(lib.hat.device), lib.kh, lib.dtype, kern=lib.kern[:, :, :n*P, :n*P], hat=lib.hat if n == lib.n else None, refl=None if lib.refl is None else lib.refl[:, :, :n*P, :n*P], hatr=lib.big.hatr if n == lib.n else None); dev = op.dev
         pos = torch.full((op.mask.numel(),), -1, device=dev); pos[op.cells] = torch.arange(len(op.cells), device=dev); t = torch.from_numpy(ty.ravel()).to(dev); nc = len(op.cells); s.g = []
         for q, o in enumerate(lib.ops):
             e = (t == q).nonzero()[:, 0]
@@ -73,7 +107,7 @@ class Layout:
         return o
     def M(s, y):
         o = torch.empty_like(y)
-        for e, I, q in s.g: o[I] = torch.einsum("ab,ebm->eam", s.lib.inv[q], y[I])
+        for e, I, q in s.g: V = s.lib.inv[q]; o[I] = V(y[I]) if callable(V) else torch.einsum("ab,ebm->eam", V, y[I])
         return o
     def one_shot(s, B):
         W = s.C(B); R = B-s.op.A(W); eta = R.T@s.M(R); S = B.T@W; return S, (eta+eta.T)/2, W, R

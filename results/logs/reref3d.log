@@ -1,0 +1,5 @@
+   gcr 20 1.4e-03
+finetight 0 residual 1.7e-02 -> 8.6e-06 in 32, output correction of reference 4.5e-11 [0.0595, 0.1745, 0.2401] last [0.0, 0.0, 0.0, 0.0172]
+   gcr 20 5.0e-02
+   gcr 40 1.6e-04
+finetight 8 residual 1.7e+00 -> 7.0e-06 in 49, output correction of reference 4.3e-11 [0.5082, 0.9712, 0.8666] last [0.059, 0.0553, 0.0084, 1.6657]

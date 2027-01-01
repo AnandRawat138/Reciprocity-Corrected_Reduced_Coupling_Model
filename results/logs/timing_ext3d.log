@@ -1,0 +1,7 @@
+fine 4 N 285840 lib 14.8s setup 2 solve 36 ms steps 0 err 0.0004 | COCG 446 ms 12 steps err 0.0008 res 0.013 | mem 1172 ref 3e-05
+fine 8 N 1306560 lib 18.1s setup 13 solve 103 ms steps 0 err 0.0004 | COCG 2692 ms 24 steps err 0.0003 res 0.017 | mem 2532 ref 3e-05
+fine 10 N 1648560 lib 23.7s setup 28 solve 135 ms steps 0 err 0.0009 | COCG 5940 ms 39 steps err 0.0064 res 0.242 | mem 3180 ref 3e-05
+sub 4 N 45480 lib 3.2s setup 2 solve 18 ms steps 1 err 0.0004 | COCG 57 ms 8 steps err 0.0002 res 0.010 | mem 966 ref 2e-05
+sub 8 N 137490 lib 3.8s setup 14 solve 50 ms steps 1 err 0.0002 | COCG 214 ms 12 steps err 0.0003 res 0.011 | mem 694 ref 1e-05
+sub 16 N 894930 lib 8.4s setup 425 solve 207 ms steps 1 err 0.0001 | COCG 1967 ms 24 steps err 0.0002 res 0.010 | mem 2662 ref 2e-05
+TIMING EXT COMPLETE

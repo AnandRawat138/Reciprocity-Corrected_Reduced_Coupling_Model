@@ -1,0 +1,22 @@
+finecal 4 97s N 663600 corr 0.00015 ref 2e-05
+finecal 8 161s N 473760 corr 0.00002 ref 1e-05
+finecal 12 224s N 858480 corr 0.00179 ref 6e-06
+finecal 16 283s N 606000 corr 0.00015 ref 2e-05
+finecal 20 376s N 707040 corr 0.00007 ref 3e-05
+finecal 24 457s N 687360 corr 0.00014 ref 3e-05
+finecal 28 513s N 734400 corr 0.00015 ref 2e-05
+finecal 32 620s N 708240 corr 0.00115 ref 7e-04
+finecal 36 682s N 662880 corr 0.00019 ref 2e-05
+finecal 40 756s N 822240 corr 0.00036 ref 1e-05
+finecal saved
+fine 4 175s N 1496160 corr 0.00042 ref 1e-05
+fine 8 247s N 1598400 corr 0.00034 ref 2e-05
+fine 12 321s N 1201920 corr 0.00251 ref 3e-05
+fine 16 392s N 1226640 corr 0.00070 ref 3e-05
+fine 20 480s N 1378080 corr 0.00024 ref 3e-05
+fine 24 565s N 1524240 corr 0.00032 ref 3e-05
+fine saved
+finetight 4 145s N 1478880 corr 0.01190 ref 3e-05
+finetight 8 256s N 1566720 corr 0.02145 ref 3e-05
+finetight 12 394s N 1522800 corr 0.36843 ref 2e-05
+finetight saved

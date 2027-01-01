@@ -90,10 +90,13 @@ def kernel_octant(kh, nz, ny, nx, near=3):
 
 
 class VIE3:
-    def __init__(self, chi, kh, dtype=None, kern=None, hat=None):
+    def __init__(self, chi, kh, dtype=None, kern=None, hat=None, refl=None, hatr=None):
+        """refl: reflected kernel of a half-space below z = 0 (halfspace.reflected_kernel); then the lowest cells touch the interface."""
         dtype = dtype or torch.complex64; self.dtype = dtype; self.chi = chi.to(dtype); self.kh = float(kh); self.n = tuple(chi.shape); self.dev = chi.device; self.mask = chi.abs() > 0
         self.cells = self.mask.flatten().nonzero()[:, 0]; self.N = 3*len(self.cells); self.inv = (1/self.chi.flatten()[self.cells]); self.matvecs = 0
         self.kern = kernel_octant(self.kh, *self.n) if kern is None else kern; self.size = [2*a for a in self.n]
+        self.refl = refl; self.hatr = hatr
+        if refl is not None and hatr is None: self._reflect(refl)
         if hat is not None: self.hat = hat; return      # transform shared with another operator of the same size
         K = torch.from_numpy(self.kern).to(self.dev); nz, ny, nx = self.n; F = []
         for c, (i, j) in enumerate(PAIRS):
@@ -108,15 +111,35 @@ class VIE3:
             F.append(torch.fft.fftn(f).to(dtype)); del f
         self.hat = torch.stack(F)
 
+    def _reflect(self, refl):
+        nz, ny, nx = self.n; R = torch.from_numpy(refl).to(self.dev); F = []; iz = torch.cat([torch.arange(nz-1, 2*nz-1), torch.arange(0, nz-1)]).to(self.dev); lz = torch.cat([torch.arange(0, nz), torch.arange(nz+1, 2*nz)]).to(self.dev)   # lag z - z'' of the flipped source -> index z + z'
+        for c, (i, j) in enumerate(PAIRS):
+            f = torch.zeros(self.size, dtype=torch.complex128, device=self.dev); q = torch.zeros((2*nz, ny, nx), dtype=torch.complex128, device=self.dev); q[lz] = R[c][iz]; sx = -1 if c in (3, 4) else 1; sy = -1 if c in (3, 5) else 1
+            f[:, :ny, :nx] = q; f[:, ny+1:, :nx] = sy*q[:, 1:].flip(1); f[:, :ny, nx+1:] = sx*q[:, :, 1:].flip(2); f[:, ny+1:, nx+1:] = sx*sy*q[:, 1:, 1:].flip(1, 2); F.append(torch.fft.fftn(f).to(self.dtype)); del f
+        self.hatr = torch.stack(F)
+    def conv(self, f):
+        """K applied to full grids (M,3,nz,ny,nx); circular in x and y on the doubled grid, first nz layers returned"""
+        h = torch.fft.fftn(f, s=self.size, dim=(2, 3, 4)); y = torch.stack([self.hat[a]*h[:, 0] + self.hat[b]*h[:, 1] + self.hat[d]*h[:, 2] for a, b, d in IDX], 1)
+        if self.hatr is not None:
+            h = torch.fft.fftn(f.flip(2), s=self.size, dim=(2, 3, 4)); r = self.hatr; y[:, 0] += r[0]*h[:, 0]+r[3]*h[:, 1]+r[4]*h[:, 2]; y[:, 1] += r[3]*h[:, 0]+r[1]*h[:, 1]+r[5]*h[:, 2]; y[:, 2] += r[2]*h[:, 2]-r[4]*h[:, 0]-r[5]*h[:, 1]
+        del h; return torch.fft.ifftn(y, dim=(2, 3, 4))[:, :, :self.n[0]]
+    def waves(self, W):
+        """right-hand sides from lists of plane waves (halfspace.waves), z = 0 at the interface, cell averages included"""
+        nz, ny, nx = self.n; c = self.cells; X = torch.stack([c % nx-(nx-1)/2, c//nx % ny-(ny-1)/2, c//(ny*nx)+.5], 1).to(torch.complex128); o = []
+        for w in W:
+            b = 0
+            for d, a in w: d = torch.as_tensor(d, dtype=torch.complex128, device=self.dev); a = torch.as_tensor(a, dtype=torch.complex128, device=self.dev); u = self.kh*d/2; f = torch.where(u.abs() < 1e-9, torch.ones_like(u), torch.sin(u)/torch.where(u.abs() < 1e-9, torch.ones_like(u), u)).prod(); ph = f*torch.exp(-1j*self.kh*(X@d)); b = b+torch.cat([ph*a[i] for i in range(3)])
+            o.append(b)
+        return torch.stack(o, 1).to(self.dtype)
     def full(self, x):
         """(N,M) values on scatterer cells -> (M,3,Nz,Ny,Nx)"""
         M = x.shape[1]; o = torch.zeros(M, 3, self.mask.numel(), dtype=self.dtype, device=self.dev); o[:, :, self.cells] = x.T.reshape(M, 3, -1); return o.reshape(M, 3, *self.n)
     def pick(self, f): return f.reshape(f.shape[0], 3, -1)[:, :, self.cells].reshape(f.shape[0], -1).T
     def K(self, x):
         o = []; nz, ny, nx = self.n
-        for c in range(x.shape[1]):     # one right-hand side at a time: bounded memory
-            h = torch.fft.fftn(self.full(x[:, c:c+1])[0], s=self.size, dim=(1, 2, 3)); y = torch.stack([self.hat[a]*h[0] + self.hat[b]*h[1] + self.hat[d]*h[2] for a, b, d in IDX]); del h
-            o.append(self.pick(torch.fft.ifftn(y, dim=(1, 2, 3))[None, :, :nz, :ny, :nx]))
+        q = max(1, int(2e6//(8*nz*ny*nx)))     # right-hand sides per FFT batch: bounded memory
+        for c in range(0, x.shape[1], q):
+            o.append(self.pick(self.conv(self.full(x[:, c:c+q]))[:, :, :, :ny, :nx]))
         return torch.cat(o, 1)
     def A(self, x): self.matvecs += x.shape[1]; return self.inv.repeat(3)[:, None]*x - self.K(x)
     def plane(self, d, e):
@@ -130,6 +153,9 @@ class VIE3:
         dz, dy, dx = iz[:, None]-iz, iy[:, None]-iy, ix[:, None]-ix; B = K[:, dz.abs(), dy.abs(), dx.abs()]; s = [dx.sign(), dy.sign(), dz.sign()]; n = len(c); A = torch.empty(3*n, 3*n, dtype=self.dtype, device=self.dev)
         for a in range(3):
             for b in range(3): A[a*n:(a+1)*n, b*n:(b+1)*n] = -(B[IDX[a][b]] if a == b else B[IDX[a][b]]*s[a]*s[b])
+        if self.refl is not None:
+            R = torch.from_numpy(self.refl).to(self.dev).to(self.dtype)[:, iz[:, None]+iz, dy.abs(), dx.abs()]; sx, sy = s[0], s[1]
+            for a, b, v in ((0, 0, R[0]), (1, 1, R[1]), (2, 2, R[2]), (0, 1, R[3]*sx*sy), (1, 0, R[3]*sx*sy), (0, 2, R[4]*sx), (2, 0, -R[4]*sx), (1, 2, R[5]*sy), (2, 1, -R[5]*sy)): A[a*n:(a+1)*n, b*n:(b+1)*n] -= v
         inv = self.inv if sel is None else self.inv[sel]; A.diagonal().add_(inv.repeat(3)); return A
 
 

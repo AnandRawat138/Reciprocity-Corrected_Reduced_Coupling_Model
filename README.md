@@ -10,10 +10,13 @@ Fast 3-D full-wave scattering analysis of finite dielectric metasurface arrays b
 | Path | Content |
 |---|---|
 | `src/physics/vie3d.py` | 3-D vector volume integral operator (FFT and dense), Mie series |
+| `src/physics/halfspace.py` | reflected Green's function and plane waves of a dielectric half-space below the array |
 | `src/correction/arraymodel.py` | library, coupling table, layout solver, correction, block COCG |
 | `experiments/study3d.py`, `analyse3d.py` | calibration and held-out queries, statistics |
-| `experiments/timing3d.py`, `design3d.py` | run times, beam-deflector search |
-| `experiments/openems3d_cases.py`, `src/simulation/openems3d.py` | comparison with openEMS (FDTD) |
+| `experiments/fine3d.py`, `reref3d.py` | mesh of half the cell size (two-grid element inverse), references recomputed with GCR |
+| `experiments/substrate3d.py` | held-out queries on a substrate |
+| `experiments/timing3d.py`, `timing_ext3d.py`, `design3d.py` | run times, beam-deflector search |
+| `experiments/openems3d_cases.py`, `phase3d.py`, `openems_sub_cases.py`, `src/simulation/openems3d.py`, `openems_sub.py` | comparison with openEMS (FDTD) in free space and on a substrate |
 | `results/raw/*3d*.json` | raw results of the 3-D study |
 | `scripts/dev3d_*.py` | development tests, including variants that failed |
 | `tests/` | unit tests: FFT = dense, symmetry, optical theorem, error identities |
@@ -36,4 +39,4 @@ S, eta, _, _ = array.one_shot(B)                           # S + eta: corrected 
 Layouts are generated from fixed seeds in `experiments/study3d.py`. Generated 2-D datasets (3.3 GB), trained 2-D networks and third-party measurements are not included; `scripts/generate_dataset.py` and `scripts/download_data.py` recreate or fetch them.
 
 ## Limits
-Free space, one frequency per table, identical orientation on a regular lattice. `|eta|` is an estimate, not a bound. At 30 cells per wavelength the mesh error can exceed the model error, in particular for resonant elements.
+Free space or a homogeneous dielectric half-space (no slab, no ground plane), one frequency per table, identical orientation on a regular lattice. `|eta|` is an estimate, not a bound. At 30 cells per wavelength the mesh error can exceed the model error, in particular for resonant elements; `Library(..., K=48, twogrid=True)` takes patterns with half the cell size. Nearly touching elements are difficult: on the fine mesh 2 of 12 such held-out queries were accepted with an error above the 1 % tolerance. `results/raw/mesh3d.json` fits one phase per array and hides part of the mesh error; use `phase3d.json`.

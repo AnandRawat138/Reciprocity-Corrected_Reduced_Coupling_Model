@@ -1,0 +1,18 @@
+sub 4 40s N 103470 lib 3.6 shot 0.016 plain/corr/eta [0.01263, 0.00027, 0.01247] steps 3 COCG 16 ref 1e-05
+sub 8 61s N 147510 lib 3.9 shot 0.018 plain/corr/eta [0.00908, 0.00047, 0.00864] steps 3 COCG 18 ref 3e-05
+sub 12 84s N 162540 lib 4.0 shot 0.018 plain/corr/eta [0.00136, 0.00025, 0.00133] steps 4 COCG 26 ref 3e-06
+sub 16 108s N 177090 lib 4.0 shot 0.018 plain/corr/eta [0.01926, 0.00101, 0.01828] steps 4 COCG 26 ref 1e-05
+sub 20 126s N 204060 lib 4.4 shot 0.019 plain/corr/eta [0.01091, 0.0005, 0.01041] steps 4 COCG 26 ref 6e-06
+sub 24 144s N 154650 lib 4.0 shot 0.018 plain/corr/eta [0.00876, 0.00038, 0.00874] steps 4 COCG 15 ref 1e-05
+sub 28 163s N 137160 lib 4.0 shot 0.018 plain/corr/eta [0.01124, 0.00014, 0.01119] steps 3 COCG 19 ref 6e-06
+sub 32 183s N 179970 lib 4.3 shot 0.019 plain/corr/eta [0.00617, 0.00073, 0.0063] steps 4 COCG 35 ref 9e-06
+sub 36 202s N 208500 lib 4.8 shot 0.022 plain/corr/eta [0.03325, 0.00692, 0.03926] steps 5 COCG 26 ref 2e-05
+sub 40 222s N 130710 lib 3.8 shot 0.020 plain/corr/eta [0.00866, 6e-05, 0.00863] steps 3 COCG 22 ref 3e-06
+sub saved
+sub16 4 140s N 729510 lib 7.9 shot 0.065 plain/corr/eta [0.0309, 0.00082, 0.03042] steps 4 COCG 48 ref 8e-06
+sub16 8 193s N 660690 lib 7.8 shot 0.066 plain/corr/eta [0.03959, 0.00235, 0.04023] steps 4 COCG 46 ref 3e-05
+sub16 saved
+subfine 4 121s N 623040 lib 14.5 shot 0.090 plain/corr/eta [0.00368, 7e-05, 0.00365] steps 8 COCG 20 ref 3e-05
+subfine 8 201s N 736560 lib 15.3 shot 0.087 plain/corr/eta [0.01513, 0.00349, 0.0185] steps 15 COCG 22 ref 1e-05
+subfine 12 288s N 540960 lib 15.5 shot 0.084 plain/corr/eta [0.00523, 0.00141, 0.00383] steps 14 COCG 23 ref 2e-05
+subfine saved

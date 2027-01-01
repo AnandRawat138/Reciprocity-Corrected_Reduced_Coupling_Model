@@ -1,0 +1,2 @@
+fine 2 N 73200 lib 17.8s setup 1 solve 24 ms steps 1 err 0.0001 | COCG 60 ms 6 steps err 0.0000 res 0.010 | mem 1223 ref 2e-05
+sub 2 N 6990 lib 2.6s setup 1 solve 8 ms steps 1 err 0.0000 | COCG 13 ms 4 steps err 0.0000 res 0.004 | mem 282 ref 2e-06
