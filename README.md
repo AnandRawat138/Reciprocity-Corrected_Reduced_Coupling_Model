@@ -16,6 +16,7 @@ Fast 3-D full-wave scattering analysis of finite dielectric metasurface arrays b
 | `experiments/fine3d.py`, `reref3d.py` | mesh of half the cell size (two-grid element inverse), references recomputed with GCR |
 | `experiments/substrate3d.py` | held-out queries on a substrate |
 | `experiments/timing3d.py`, `timing_ext3d.py`, `design3d.py` | run times, beam-deflector search |
+| `experiments/memory3d.py` | peak GPU and system memory, stored tensors (`results/raw/memory3d.json`) |
 | `experiments/openems3d_cases.py`, `phase3d.py`, `openems_sub_cases.py`, `src/simulation/openems3d.py`, `openems_sub.py` | comparison with openEMS (FDTD) in free space and on a substrate |
 | `results/raw/*3d*.json` | raw results of the 3-D study |
 | `scripts/dev3d_*.py` | development tests, including variants that failed |

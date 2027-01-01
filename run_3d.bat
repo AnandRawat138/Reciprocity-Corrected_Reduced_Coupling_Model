@@ -10,6 +10,7 @@ set PY=.venv\Scripts\python.exe
 %PY% experiments\analyse3d.py || exit /b 1
 %PY% experiments\timing3d.py || exit /b 1
 %PY% experiments\timing_ext3d.py fine sub || exit /b 1
+%PY% experiments\memory3d.py run || exit /b 1
 %PY% experiments\design3d.py || exit /b 1
 if exist .venv-openems (
   .venv-openems\Scripts\python.exe experiments\openems3d_cases.py run || exit /b 1
