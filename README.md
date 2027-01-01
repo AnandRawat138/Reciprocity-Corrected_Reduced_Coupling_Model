@@ -18,13 +18,14 @@ Fast 3-D full-wave scattering analysis of finite dielectric metasurface arrays b
 | `experiments/timing3d.py`, `timing_ext3d.py`, `design3d.py` | run times, beam-deflector search |
 | `experiments/memory3d.py` | peak GPU and system memory, stored tensors (`results/raw/memory3d.json`) |
 | `experiments/openems3d_cases.py`, `phase3d.py`, `openems_sub_cases.py`, `src/simulation/openems3d.py`, `openems_sub.py` | comparison with openEMS (FDTD) in free space and on a substrate |
+| `src/correction/cbfm.py`, `experiments/cbfm3d.py`, `cbfm_stats.py`, `cbfm_time.py` | CBFM-enhanced baselines adapted to a fixed element library (not the published algorithms), acceptance statistics, paired run times |
 | `results/raw/*3d*.json` | raw results of the 3-D study |
 | `scripts/dev3d_*.py` | development tests, including variants that failed |
 | `tests/` | unit tests: FFT = dense, symmetry, optical theorem, error identities |
 | other files in `src/`, `experiments/`, `scripts/` | earlier 2-D study with a neural operator (`gsnso`), kept for completeness |
 
 ## Run
-Windows, NVIDIA GPU with 6 GB or more. `setup.bat` creates the environment; `run_3d.bat` repeats the 3-D study. openEMS is optional: set `OPENEMS_INSTALL_PATH` before `setup.bat`.
+Windows, NVIDIA GPU with 6 GB or more. `setup.bat` creates the environment; `run_3d.bat` repeats the 3-D study. `run_cbfm.bat` repeats the CBFM comparison (use `cbfm_stats.py` for its counts; `cbfm_analyse.py` also counts outputs that were never accepted). openEMS is optional: set `OPENEMS_INSTALL_PATH` before `setup.bat`.
 
 ```python
 import numpy as np

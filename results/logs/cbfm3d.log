@@ -1,0 +1,75 @@
+cal 8 29s
+cal 16 57s
+cal 24 85s
+cal 32 114s
+cal 40 142s
+cal 48 170s
+cal 56 199s
+cal saved
+test 8 29s
+test 16 58s
+test 24 87s
+test 32 116s
+test 40 144s
+test 48 173s
+test 56 201s
+test saved
+shapes 8 26s
+shapes 16 53s
+shapes 24 79s
+shapes saved
+tight 8 59s
+tight 16 122s
+tight 24 190s
+tight saved
+eps12 8 31s
+eps12 16 61s
+eps12 24 90s
+eps12 saved
+freq 8 29s
+freq 16 57s
+freq 24 88s
+freq saved
+size16 8 66s
+size16 16 123s
+size16 saved
+finecal 8 131s
+finecal 16 258s
+finecal 24 390s
+finecal 32 533s
+finecal 40 667s
+finecal saved
+fine 8 170s
+fine 16 330s
+fine 24 510s
+fine saved
+finetight 8 210s
+finetight saved
+test 0 [1.4076, 0.6122, 1.5506, 3.1307, 0.6656, 1.235, 0.1786, 0.004, 0.0005, 0.0, 0.0, 0.0] form 36.1s rest 0.57s
+test 1 [0.6642, 0.6627, 0.4116, 0.3326, 0.0988, 0.0039, 0.0029, 0.0001, 0.0, 0.0] form 25.1s rest 0.39s
+test 2 [0.6417, 1.5824, 1.3245, 0.0413, 0.0085, 0.0005, 0.0, 0.0] form 16.5s rest 0.30s
+test 3 [45.8021, 5.8934, 3.1682, 22.1192, 17.1838, 5.6673, 7.6129, 0.7899, 4.4342, 0.7649, 1.1338, 0.0287, 0.0046] form 42.3s rest 0.66s
+test 4 [1.0947, 2.4251, 7.3103, 2.0949, 4.193, 7.1902, 1.5109, 1.2849, 0.4568, 0.0185, 0.0004, 0.0, 0.0] form 41.4s rest 0.55s
+test 5 [1.888, 3.2666, 5.8211, 5.5542, 2.1574, 1.9572, 2.0987, 1.7342, 0.0299, 0.0014, 0.0, 0.0] form 35.8s rest 0.55s
+test 6 [1.1102, 10.5298, 2.226, 4.7859, 9.4662, 0.7798, 1.6527, 0.6601, 0.0853, 0.0299, 0.0003, 0.0, 0.0] form 42.3s rest 0.62s
+test 7 [5.0727, 3.5965, 2.1568, 0.8481, 0.5777, 0.0847, 0.0053, 0.0003, 0.0, 0.0] form 25.1s rest 0.38s
+tight 0 [1.095, 3.7624, 2.905, 7.0942, 12.3231, 7.2718, 7.6428, 10.805, 10.9293, 9.4596, 7.8519, 24.7625, 12.3746] form 44.5s rest 0.84s
+tight 1 [0.3032, 1.1538, 0.9219, 0.8618, 2.2476, 2.2203, 1.8265, 2.8503, 2.0877, 1.4678, 0.8004, 1.6271, 0.52] form 44.6s rest 0.85s
+tight 2 [5.3852, 4.7533, 10.5553, 5.4196, 8.2225, 12.3809, 78.4565, 7.8745, 23.1101, 25.1245, 9.0545, 7.4251, 5.7111] form 44.6s rest 0.87s
+tight 3 [5.4296, 3.7479, 8.8917, 6.4244, 4.8075, 3.5636, 11.856, 27.6831, 12.2088, 11.9225, 19.1527, 17.7807, 11.1667] form 44.5s rest 0.86s
+tight 4 [10.3853, 9.456, 12.7483, 10.6583, 4.3995, 9.7538, 4.164, 6.0144, 6.2457, 5.5829, 3.0183, 5.3394, 5.1929] form 44.2s rest 0.79s
+tight 5 [1.2971, 6.9283, 17.0371, 3.8122, 20.5966, 7.525, 7.5325, 12.3554, 20.8227, 10.451, 5.3003, 10.5184, 7.2517] form 44.0s rest 0.77s
+tight 6 [3.4184, 8.0802, 4.5929, 17.0679, 7.9335, 11.5824, 4.2842, 3.7093, 12.5594, 4.2964, 3.467, 3.3934, 14.5713] form 43.8s rest 0.71s
+tight 7 [3.3899, 3.9361, 3.0224, 2.7171, 3.2543, 3.1783, 1.7959, 2.5082, 4.2462, 1.8572, 9.2848, 9.2087, 2.2772] form 44.0s rest 0.76s
+free 8 proposed setup+solve 24 ms steps [0, 0, 0, 0, 0] err 0.0004 ratio 1.00
+free 8 deflated setup+solve 23 ms steps [0, 0, 0, 0, 0] err 0.0083 ratio 0.96
+free 8 jacobi setup+solve 40 ms steps [1, 1, 1, 1, 1] err 0.0004 ratio 1.67
+free 8 gmres setup+solve 40 ms steps [1, 1, 1, 1, 1] err 0.0004 ratio 1.68
+free 16 proposed setup+solve 548 ms steps [0, 1, 1, 1, 1] err 0.0012 ratio 1.00
+free 16 deflated setup+solve 551 ms steps [1, 1, 1, 1, 2] err 0.0011 ratio 1.00
+free 16 jacobi setup+solve 526 ms steps [1, 1, 1, 1, 1] err 0.0043 ratio 0.96
+free 16 gmres setup+solve 527 ms steps [1, 1, 1, 1, 1] err 0.0039 ratio 0.96
+fine 8 proposed setup+solve 113 ms steps [0, 1, 0, 1, 0] err 0.0004 ratio 1.00
+fine 8 deflated setup+solve 278 ms steps [1, 1, 1, 1, 1] err 0.0001 ratio 2.45
+fine 8 jacobi setup+solve 227 ms steps [1, 1, 1, 1, 1] err 0.0004 ratio 2.01
+fine 8 gmres setup+solve 229 ms steps [1, 1, 1, 1, 1] err 0.0003 ratio 2.02
