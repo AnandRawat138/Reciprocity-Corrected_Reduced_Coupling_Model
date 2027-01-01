@@ -1,0 +1,31 @@
+{
+ "tag": "lr_gsnso_0.003",
+ "args": {
+  "model": "gsnso",
+  "frac": 1,
+  "seed": 0,
+  "steps": 800,
+  "bs": 16,
+  "ex": 4,
+  "lr": 0.003,
+  "loss": "",
+  "tag": "lr_gsnso_0.003",
+  "ch": 16,
+  "layers": 4,
+  "width": 64,
+  "every": 800
+ },
+ "loss": "both",
+ "params": 1843408,
+ "history": [
+  {
+   "step": 800,
+   "train": 0.636130956120103,
+   "val_err": 0.5653906464576721,
+   "val_res": 0.1695275604724884,
+   "sec": 83.41996455192566
+  }
+ ],
+ "train_seconds": 83.41996455192566,
+ "peak_gpu_mb": 1759.79638671875
+}

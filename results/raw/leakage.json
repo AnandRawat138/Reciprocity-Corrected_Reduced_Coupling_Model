@@ -1,0 +1,72 @@
+{
+ "val": {
+  "exact": 0,
+  "near": 0,
+  "same_map": 0,
+  "min_distance_median": 0.5865731835365295,
+  "n": 150
+ },
+ "cal": {
+  "exact": 0,
+  "near": 0,
+  "same_map": 2,
+  "min_distance_median": 0.5895262956619263,
+  "n": 300
+ },
+ "test": {
+  "exact": 0,
+  "near": 0,
+  "same_map": 0,
+  "min_distance_median": 0.5775052309036255,
+  "n": 300
+ },
+ "ood_geom": {
+  "exact": 0,
+  "near": 0,
+  "same_map": 0,
+  "min_distance_median": 0.6997632384300232,
+  "n": 100
+ },
+ "ood_freq": {
+  "exact": 0,
+  "near": 0,
+  "same_map": 0,
+  "min_distance_median": 0.595885694026947,
+  "n": 100
+ },
+ "ood_mat": {
+  "exact": 0,
+  "near": 0,
+  "same_map": 0,
+  "min_distance_median": 0.5868740081787109,
+  "n": 100
+ },
+ "ood_exc": {
+  "exact": 0,
+  "near": 0,
+  "same_map": 0,
+  "min_distance_median": 0.5874581336975098,
+  "n": 100
+ },
+ "dev_size": {
+  "exact": 0,
+  "near": 0,
+  "same_map": 0,
+  "min_distance_median": 0.6765590906143188,
+  "n": 40
+ },
+ "ood_size": {
+  "exact": 0,
+  "near": 0,
+  "same_map": 0,
+  "min_distance_median": 0.6731473207473755,
+  "n": 60
+ },
+ "ood_size4": {
+  "exact": 0,
+  "near": 0,
+  "same_map": 0,
+  "min_distance_median": 0.7485592365264893,
+  "n": 20
+ }
+}

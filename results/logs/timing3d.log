@@ -1,0 +1,6 @@
+n 4 N 40350 r 32 lib 3.4s setup 2 solve 17 ms steps 1 err 0.0004 | COCG 63 ms 12 steps err 0.0002 res 0.009 | diag 230 ms 66 res 0.008 | mem 480MB
+n 8 N 114540 r 32 lib 3.0s setup 11 solve 11 ms steps 0 err 0.0004 | COCG 281 ms 26 steps err 0.0034 res 0.006 | diag 1189 ms 128 res 0.010 | mem 496MB
+n 12 N 458940 r 32 lib 4.6s setup 93 solve 88 ms steps 1 err 0.0006 | COCG 2211 ms 63 steps err 0.0082 res 0.010 | diag 14001 ms 600 res 0.517 | mem 1384MB
+n 16 N 891330 r 32 lib 7.7s setup 436 solve 147 ms steps 1 err 0.0012 | COCG 6206 ms 99 steps err 0.0034 res 0.010 | diag nan ms 0 res 1.000 | mem 2387MB
+n 20 N 1110900 r 16 lib 5.4s setup 224 solve 212 ms steps 1 err 0.0026 | COCG 6006 ms 72 steps err 1.7100 res 0.011 | diag nan ms 0 res 1.000 | mem 2225MB
+n 24 N 1577760 r 16 lib 6.7s setup 606 solve 466 ms steps 2 err 0.0042 | COCG 13163 ms 109 steps err 0.0018 res 0.010 | diag nan ms 0 res 1.000 | mem 3233MB

@@ -1,0 +1,16 @@
+dielTM_dec8f.exp 1 {'operator': 0.3, 'gsnso': 0.287, 'reference': 0.287} {'operator': 85559805.4666, 'gsnso': 0.0} 1.0 0.0
+dielTM_dec8f.exp 2 {'operator': 0.128, 'gsnso': 0.09, 'reference': 0.09} {'operator': 259670830.5519, 'gsnso': 0.0} 2.0 0.0
+dielTM_dec8f.exp 3 {'operator': 0.304, 'gsnso': 0.115, 'reference': 0.115} {'operator': 743199306.9512, 'gsnso': 0.0} 2.0 0.0
+dielTM_dec8f.exp 4 {'operator': 0.488, 'gsnso': 0.127, 'reference': 0.127} {'operator': 215699177.7832, 'gsnso': 0.0} 2.7 0.0
+dielTM_dec8f.exp 5 {'operator': 0.741, 'gsnso': 0.161, 'reference': 0.161} {'operator': 8.6544, 'gsnso': 0.0013} 2.6 0.0
+dielTM_dec8f.exp 6 {'operator': 0.169, 'gsnso': 0.158, 'reference': 0.158} {'operator': 0.1004, 'gsnso': 0.0006} 1.7 0.0
+dielTM_dec8f.exp 7 {'operator': 0.22, 'gsnso': 0.192, 'reference': 0.192} {'operator': 0.1154, 'gsnso': 0.0001} 2.0 0.0
+dielTM_dec8f.exp 8 {'operator': 0.338, 'gsnso': 0.223, 'reference': 0.224} {'operator': 0.2887, 'gsnso': 0.0042} 2.2 0.0
+twodielTM_8f.exp 1 {'operator': 0.229, 'gsnso': 0.168, 'reference': 0.168} {'operator': 112341722.3676, 'gsnso': 0.0} 1.9 0.0
+twodielTM_8f.exp 2 {'operator': 0.275, 'gsnso': 0.109, 'reference': 0.109} {'operator': 291357846.286, 'gsnso': 0.0} 2.0 0.0
+twodielTM_8f.exp 3 {'operator': 0.554, 'gsnso': 0.146, 'reference': 0.146} {'operator': 949440580.4737, 'gsnso': 0.0001} 2.9 0.0
+twodielTM_8f.exp 4 {'operator': 0.815, 'gsnso': 0.169, 'reference': 0.169} {'operator': 140572498.0876, 'gsnso': 0.0001} 3.5 0.0
+twodielTM_8f.exp 5 {'operator': 0.468, 'gsnso': 0.214, 'reference': 0.214} {'operator': 0.523, 'gsnso': 0.0009} 2.2 0.0
+twodielTM_8f.exp 6 {'operator': 0.316, 'gsnso': 0.233, 'reference': 0.233} {'operator': 0.2088, 'gsnso': 0.0003} 2.0 0.0
+twodielTM_8f.exp 7 {'operator': 0.299, 'gsnso': 0.279, 'reference': 0.279} {'operator': 0.1369, 'gsnso': 0.0002} 2.1 0.0
+twodielTM_8f.exp 8 {'operator': 0.412, 'gsnso': 0.322, 'reference': 0.322} {'operator': 0.3009, 'gsnso': 0.0014} 2.8 0.0

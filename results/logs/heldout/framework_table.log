@@ -1,0 +1,43 @@
+jacobi   test       m=2 true 1%: 16/15/14 | stop 1% steps 22.6/21.9/19.7 acc 1.00/1.00 viol 0.0/0.006666666666666667 | 5% 19.1/16.1
+jacobi   ood_geom   m=2 true 1%: 14/13/13 | stop 1% steps 19.4/18.9/16.9 acc 1.00/1.00 viol 0.0/0.0 | 5% 17.0/14.5
+jacobi   ood_freq   m=2 true 1%: 28/24/24 | stop 1% steps 33.6/32.4/29.4 acc 1.00/1.00 viol 0.0/0.01 | 5% 27.8/23.5
+jacobi   ood_mat    m=2 true 1%: 29/26/26 | stop 1% steps 35.2/33.6/30.6 acc 0.99/1.00 viol 0.0/0.03 | 5% 28.4/24.8
+jacobi   ood_size   m=2 true 1%: 26/24/24 | stop 1% steps 40.0/38.5/33.5 acc 0.98/1.00 viol 0.0/0.016666666666666666 | 5% 32.1/24.1
+jacobi   ood_size4  m=2 true 1%: 46/38/38 | stop 1% steps 67.8/65.5/55.6 acc 0.75/0.85 viol 0.0/0.058823529411764705 | 5% 55.0/38.0
+   q {'conv': 4.75, 'res2': 3.19, 'goal': 42.15}
+jacobi   test       m=4 true 1%: 12/10/10 | stop 1% steps 14.7/14.5/13.0 acc 1.00/1.00 viol 0.0/0.013333333333333334 | 5% 12.8/11.2
+jacobi   ood_geom   m=4 true 1%: 10/9/8 | stop 1% steps 12.4/12.3/10.9 acc 1.00/1.00 viol 0.0/0.01 | 5% 11.0/9.5
+jacobi   ood_freq   m=4 true 1%: 17/16/16 | stop 1% steps 21.1/20.9/18.9 acc 1.00/1.00 viol 0.0/0.0 | 5% 18.1/15.8
+jacobi   ood_mat    m=4 true 1%: 18/16/16 | stop 1% steps 21.6/21.3/19.4 acc 1.00/1.00 viol 0.0/0.02 | 5% 18.3/16.5
+jacobi   ood_size   m=4 true 1%: 17/16/15 | stop 1% steps 24.4/24.1/21.2 acc 0.98/1.00 viol 0.0/0.016666666666666666 | 5% 20.4/16.6
+jacobi   ood_size4  m=4 true 1%: 28/25/25 | stop 1% steps 45.2/44.6/38.0 acc 1.00/1.00 viol 0.0/0.2 | 5% 36.4/26.5
+   q {'conv': 4.8, 'res2': 4.05, 'goal': 42.98}
+block    test       m=2 true 1%: 3/3/2 | stop 1% steps 4.5/4.4/3.5 acc 1.00/1.00 viol 0.016666666666666666/0.013333333333333334 | 5% 3.5/2.7
+block    ood_geom   m=2 true 1%: 4/3/3 | stop 1% steps 4.6/4.4/3.5 acc 1.00/1.00 viol 0.0/0.0 | 5% 3.6/2.7
+block    ood_freq   m=2 true 1%: 4/3/2 | stop 1% steps 5.0/4.9/3.8 acc 1.00/1.00 viol 0.01/0.01 | 5% 3.7/3.0
+block    ood_mat    m=2 true 1%: 4/3/3 | stop 1% steps 5.0/4.8/4.0 acc 1.00/1.00 viol 0.04/0.02 | 5% 3.5/3.2
+block    ood_size   m=2 true 1%: 6/4/4 | stop 1% steps 8.6/8.3/5.7 acc 1.00/1.00 viol 0.016666666666666666/0.1 | 5% 6.2/3.9
+block    ood_size4  m=2 true 1%: 8/6/6 | stop 1% steps 13.9/13.2/7.8 acc 1.00/1.00 viol 0.05/0.15 | 5% 9.0/4.8
+   q {'conv': 1.31, 'res2': 1.0, 'goal': 4.29}
+block    test       m=4 true 1%: 3/3/3 | stop 1% steps 3.7/3.6/3.1 acc 1.00/1.00 viol 0.01/0.013333333333333334 | 5% 3.1/2.6
+block    ood_geom   m=4 true 1%: 3/3/3 | stop 1% steps 3.6/3.6/3.1 acc 1.00/1.00 viol 0.0/0.0 | 5% 3.1/2.6
+block    ood_freq   m=4 true 1%: 3/3/3 | stop 1% steps 4.0/3.9/3.5 acc 1.00/1.00 viol 0.01/0.0 | 5% 3.3/2.9
+block    ood_mat    m=4 true 1%: 3/3/3 | stop 1% steps 3.9/3.8/3.5 acc 1.00/1.00 viol 0.02/0.01 | 5% 3.1/2.9
+block    ood_size   m=4 true 1%: 5/4/4 | stop 1% steps 6.2/6.0/5.0 acc 1.00/1.00 viol 0.0/0.016666666666666666 | 5% 4.8/3.8
+block    ood_size4  m=4 true 1%: 6/5/6 | stop 1% steps 9.8/9.2/6.8 acc 1.00/1.00 viol 0.05/0.2 | 5% 6.7/4.2
+   q {'conv': 1.39, 'res2': 1.0, 'goal': 5.66}
+gsnso_s0 test       m=2 true 1%: 3/2/1 | stop 1% steps 5.4/4.3/3.2 acc 1.00/1.00 viol 0.023333333333333334/0.02666666666666667 | 5% 3.5/2.0
+gsnso_s0 ood_geom   m=2 true 1%: 3/2/1 | stop 1% steps 5.0/4.1/3.1 acc 1.00/1.00 viol 0.02/0.02 | 5% 3.5/2.1
+gsnso_s0 ood_freq   m=2 true 1%: 5/4/3 | stop 1% steps 12.6/11.3/9.8 acc 0.90/0.91 viol 0.011111111111111112/0.04395604395604396 | 5% 9.8/7.7
+gsnso_s0 ood_mat    m=2 true 1%: 9/6/6 | stop 1% steps 15.4/13.5/11.8 acc 0.92/0.92 viol 0.043478260869565216/0.09782608695652174 | 5% 11.8/9.3
+gsnso_s0 ood_size   m=2 true 1%: 3/2/2 | stop 1% steps 7.2/5.6/3.8 acc 1.00/1.00 viol 0.016666666666666666/0.1 | 5% 4.1/2.0
+gsnso_s0 ood_size4  m=2 true 1%: 5/3/2 | stop 1% steps 11.0/7.5/4.4 acc 1.00/1.00 viol 0.1/0.25 | 5% 5.2/2.4
+   q {'conv': 3.38, 'res2': 1.36, 'goal': 5.03}
+gsnso_s0 test       m=4 true 1%: 3/2/2 | stop 1% steps 5.0/4.6/3.3 acc 1.00/1.00 viol 0.0033333333333333335/0.02666666666666667 | 5% 3.7/2.4
+gsnso_s0 ood_geom   m=4 true 1%: 3/2/2 | stop 1% steps 4.5/4.2/3.0 acc 1.00/1.00 viol 0.0/0.01 | 5% 3.4/2.2
+gsnso_s0 ood_freq   m=4 true 1%: 5/4/4 | stop 1% steps 10.6/9.7/7.8 acc 0.97/1.00 viol 0.0/0.07 | 5% 7.8/5.9
+gsnso_s0 ood_mat    m=4 true 1%: 8/6/6 | stop 1% steps 12.4/11.2/9.3 acc 0.96/0.98 viol 0.0/0.14285714285714285 | 5% 9.3/7.1
+gsnso_s0 ood_size   m=4 true 1%: 4/2/2 | stop 1% steps 6.6/5.8/3.8 acc 1.00/1.00 viol 0.0/0.1 | 5% 4.4/2.1
+gsnso_s0 ood_size4  m=4 true 1%: 4/3/3 | stop 1% steps 10.2/8.5/4.4 acc 1.00/1.00 viol 0.05/0.3 | 5% 5.5/2.4
+   q {'conv': 4.07, 'res2': 2.25, 'goal': 4.75}
+wrote framework

@@ -1,0 +1,8 @@
+# Record of the settings used for the reported runs. The scripts hold the same values as defaults.
+grid: {ny: 32, nx: 128, cells_per_wavelength_at_f0: 32}
+train_ranges: {eps_r: [4, 12], f_over_f0: [0.8, 1.2], loss_tangent: [0, 0.05], shapes: [rect, disk, ellipse, ring]}
+training: {steps_equal_budget: 5000, steps_final: 15000, residual_input_steps: 2, share_long_apertures: 0.4, batch_geometries: 16, excitations_per_geometry: 4, optimizer: AdamW, weight_decay: 1.0e-4, warmup: 300, schedule: cosine, residual_weight: 0.3, grad_clip: 1.0}
+model_final: {channels: 8, layers: 4, encoder_width: 64, gate_bound: 3, latent_damping: 0.3}
+model_equal_budget: {channels: 16, layers: 4, encoder_width: 64}
+correction: {safeguard: diag_chi_R, kappa: 1.0e-4, tau_max: 0.1, alpha: 0.1, max_iter_gsnso: 40, max_iter_classical: 300}
+openems: {pml_cells: 10, padding_cells: 24, end_criteria: 1.0e-6, mesh_levels: [1, 2]}

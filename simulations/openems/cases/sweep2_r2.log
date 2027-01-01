@@ -1,0 +1,78 @@
+E:\transaction\GSNSO\.venv-openems\Lib\site-packages\h5py\__init__.py:36: UserWarning: h5py is running against HDF5 2.1.1 when it was built against 2.0.0, this may cause problems
+  _warn(("h5py is running against HDF5 {0} when it was built against {1}, "
+openEMS - fixed number of threads: 2
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version v0.37.0-rc1
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: v0.7.0-rc1
+		hdf5   -- Version: 2.1.1
+		          compiled against: HDF5 library version: 2.1.1
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_91
+		vtk -- Version: 9.3.20231030
+		       compiled against: 9.3.20231030
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 373x181x3 --> 202539 FDTD cells 
+FDTD timestep is: 9.0211e-13 s; Nyquist rate: 42 timesteps @1.31966e+10 Hz
+Excitation signal length is: 1059 timesteps (9.55334e-10s)
+Max. number of timesteps: 200000 ( --> 188.857 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:          840 || Speed:   41.9 MC/s (4.829e-03 s/TS) || Energy: ~1.03e-13 (- 0.00dB)
+[@        8s] Timestep:         1670 || Speed:   42.0 MC/s (4.822e-03 s/TS) || Energy: ~1.02e-15 (-20.05dB)
+[@       12s] Timestep:         2510 || Speed:   42.1 MC/s (4.807e-03 s/TS) || Energy: ~8.69e-16 (-20.74dB)
+[@       16s] Timestep:         3340 || Speed:   41.8 MC/s (4.842e-03 s/TS) || Energy: ~5.59e-16 (-22.66dB)
+[@       20s] Timestep:         4170 || Speed:   41.8 MC/s (4.842e-03 s/TS) || Energy: ~2.19e-16 (-26.73dB)
+[@       24s] Timestep:         5010 || Speed:   42.2 MC/s (4.797e-03 s/TS) || Energy: ~1.22e-16 (-29.28dB)
+[@       28s] Timestep:         5830 || Speed:   41.5 MC/s (4.885e-03 s/TS) || Energy: ~1.13e-16 (-29.60dB)
+[@       32s] Timestep:         6640 || Speed:   41.0 MC/s (4.940e-03 s/TS) || Energy: ~5.85e-17 (-32.46dB)
+[@       36s] Timestep:         7460 || Speed:   41.1 MC/s (4.926e-03 s/TS) || Energy: ~3.69e-17 (-34.46dB)
+[@       40s] Timestep:         8280 || Speed:   41.3 MC/s (4.906e-03 s/TS) || Energy: ~3.97e-17 (-34.14dB)
+[@       44s] Timestep:         9114 || Speed:   42.1 MC/s (4.810e-03 s/TS) || Energy: ~2.43e-17 (-36.27dB)
+[@       48s] Timestep:         9950 || Speed:   42.3 MC/s (4.793e-03 s/TS) || Energy: ~1.31e-17 (-38.96dB)
+[@       52s] Timestep:        10794 || Speed:   42.4 MC/s (4.780e-03 s/TS) || Energy: ~8.80e-18 (-40.68dB)
+[@       56s] Timestep:        11634 || Speed:   42.3 MC/s (4.791e-03 s/TS) || Energy: ~4.96e-18 (-43.17dB)
+[@     1m00s] Timestep:        12500 || Speed:   43.8 MC/s (4.622e-03 s/TS) || Energy: ~6.53e-18 (-41.98dB)
+[@     1m04s] Timestep:        13380 || Speed:   44.5 MC/s (4.550e-03 s/TS) || Energy: ~1.94e-18 (-47.26dB)
+[@     1m08s] Timestep:        14270 || Speed:   44.7 MC/s (4.531e-03 s/TS) || Energy: ~1.92e-18 (-47.29dB)
+[@     1m12s] Timestep:        15204 || Speed:   47.0 MC/s (4.312e-03 s/TS) || Energy: ~1.06e-18 (-49.86dB)
+[@     1m16s] Timestep:        16160 || Speed:   48.1 MC/s (4.214e-03 s/TS) || Energy: ~9.31e-19 (-50.44dB)
+[@     1m20s] Timestep:        17120 || Speed:   48.3 MC/s (4.190e-03 s/TS) || Energy: ~8.70e-19 (-50.73dB)
+[@     1m24s] Timestep:        18090 || Speed:   48.7 MC/s (4.157e-03 s/TS) || Energy: ~6.34e-19 (-52.10dB)
+[@     1m28s] Timestep:        19080 || Speed:   50.1 MC/s (4.042e-03 s/TS) || Energy: ~3.68e-19 (-54.47dB)
+[@     1m32s] Timestep:        20100 || Speed:   51.3 MC/s (3.952e-03 s/TS) || Energy: ~2.74e-19 (-55.75dB)
+[@     1m36s] Timestep:        21120 || Speed:   51.4 MC/s (3.937e-03 s/TS) || Energy: ~1.22e-19 (-59.27dB)
+[@     1m40s] Timestep:        22130 || Speed:   51.1 MC/s (3.961e-03 s/TS) || Energy: ~1.37e-19 (-58.76dB)
+[@     1m44s] Timestep:        23140 || Speed:   51.0 MC/s (3.968e-03 s/TS) || Energy: ~7.23e-20 (-61.53dB)
+Time for 23140 iterations with 202539.00 cells : 104.51 sec
+Speed: 44.84 MCells/s 
+openEMS - fixed number of threads: 2
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version v0.37.0-rc1
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: v0.7.0-rc1
+		hdf5   -- Version: 2.1.1
+		          compiled against: HDF5 library version: 2.1.1
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_91
+		vtk -- Version: 9.3.20231030
+		       compiled against: 9.3.20231030
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 373x181x3 --> 202539.00 FDTD cells 
+FDTD timestep is: 0.00 s; Nyquist rate: 42 timesteps @13196577133.00 Hz
+Excitation signal length is: 1059 timesteps (0.00s)
+Max. number of timesteps: 200000 ( --> 188.86 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:          950 || Speed:   47.7 MC/s (4.249e-03 s/TS) || Energy: ~2.42e-16 (-23.96dB)
+[@        8s] Timestep:         1910 || Speed:   48.4 MC/s (4.185e-03 s/TS) || Energy: ~2.95e-26 (-123.09dB)
+Time for 1910 iterations with 202539.00 cells : 8.05 sec
+Speed: 48.03 MCells/s 

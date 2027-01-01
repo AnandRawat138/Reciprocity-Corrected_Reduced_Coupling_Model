@@ -1,0 +1,20 @@
+dev_B 500 train 2.1959 val err 0.7676 res 0.3766 51s
+dev_B 1000 train 1.9430 val err 0.7196 res 0.3501 94s
+dev_B 1500 train 1.8176 val err 0.6827 res 0.2360 137s
+dev_B 2000 train 1.7340 val err 0.6490 res 0.2451 180s
+dev_B 2500 train 1.7075 val err 0.6428 res 0.2143 223s
+dev_C 500 train 2.3549 val err 0.8459 res 0.3967 41s
+dev_C 1000 train 2.0729 val err 0.7817 res 0.3679 73s
+dev_C 1500 train 1.9679 val err 0.7514 res 0.3284 104s
+dev_C 2000 train 1.8956 val err 0.7230 res 0.2818 135s
+dev_C 2500 train 1.8731 val err 0.7160 res 0.2538 167s
+dev_A 500 train 2.1590 val err 0.7215 res 0.2814 254s
+dev_A 1000 train 1.7497 val err 0.6610 res 0.3221 463s
+dev_A 1500 train 1.5724 val err 0.5844 res 0.1960 644s
+dev_A 2000 train 1.4325 val err 0.5356 res 0.2058 797s
+dev_A 2500 train 1.3769 val err 0.5131 res 0.1491 902s
+jacobi  val/m2: 16it p90 26 68ms | val/m4: 10it p90 17 37ms | dev_mat/m2: 27it p90 35 101ms | dev_mat/m4: 16it p90 25 57ms | dev_size/m2: 30it p90 47 111ms | dev_size/m4: 16it p90 28 72ms | nx512/m2: 36it p90 60 142ms | nx512/m4: 22it p90 49 89ms | nx1024/m2: 64it p90 99 222ms | nx1024/m4: 31it p90 54 102ms |
+gsnso_s0  val/m2: 4it p90 6 81ms | val/m4: 3it p90 6 66ms | dev_mat/m2: 6it p90 20 131ms | dev_mat/m4: 6it p90 13 111ms | dev_size/m2: 9it p90 16 132ms | dev_size/m4: 6it p90 13 100ms | nx512/m2: 99it p90 99 891ms | nx512/m4: 59it p90 99 620ms | nx1024/m2: 99it p90 99 1137ms | nx1024/m4: 99it p90 99 1370ms |
+dev_A  val/m2: 4it p90 8 74ms | val/m4: 4it p90 6 57ms | dev_mat/m2: 6it p90 13 100ms | dev_mat/m4: 7it p90 11 92ms | dev_size/m2: 6it p90 12 98ms | dev_size/m4: 3it p90 11 68ms | nx512/m2: 8it p90 9 108ms | nx512/m4: 4it p90 11 66ms | nx1024/m2: 99it p90 99 958ms | nx1024/m4: 17it p90 99 329ms |
+dev_B  val/m2: 7it p90 15 93ms | val/m4: 6it p90 11 71ms | dev_mat/m2: 12it p90 21 135ms | dev_mat/m4: 11it p90 16 124ms | dev_size/m2: 12it p90 21 110ms | dev_size/m4: 6it p90 18 80ms | nx512/m2: 10it p90 14 104ms | nx512/m4: 8it p90 19 80ms | nx1024/m2: 16it p90 22 130ms | nx1024/m4: 8it p90 15 84ms |
+dev_C  val/m2: 10it p90 21 91ms | val/m4: 7it p90 13 61ms | dev_mat/m2: 20it p90 28 137ms | dev_mat/m4: 13it p90 20 96ms | dev_size/m2: 18it p90 99 136ms | dev_size/m4: 8it p90 24 73ms | nx512/m2: 14it p90 21 107ms | nx512/m4: 12it p90 29 92ms | nx1024/m2: 18it p90 99 140ms | nx1024/m4: 10it p90 42 66ms |

@@ -1,0 +1,6 @@
+abl_full|cal|4 median it to 1% 2.0 err0 median 0.0931
+abl_full|test|4 median it to 1% 2.0 err0 median 0.1049
+abl_full|ood_geom|4 median it to 1% 2.0 err0 median 0.0802
+abl_full|ood_mat|4 median it to 1% 6.0 err0 median 0.3435
+abl_full|ood_size|4 median it to 1% 2.0 err0 median 0.0857
+abl_full|ood_size4|4 median it to 1% 3.0 err0 median 0.0893

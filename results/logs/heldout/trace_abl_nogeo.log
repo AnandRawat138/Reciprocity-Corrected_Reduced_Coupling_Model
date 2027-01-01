@@ -1,0 +1,6 @@
+abl_nogeo|cal|4 median it to 1% 8.0 err0 median 0.3984
+abl_nogeo|test|4 median it to 1% 9.0 err0 median 0.4197
+abl_nogeo|ood_geom|4 median it to 1% 7.0 err0 median 0.453
+abl_nogeo|ood_mat|4 median it to 1% 15.0 err0 median 0.5294
+abl_nogeo|ood_size|4 median it to 1% 12.5 err0 median 0.402
+abl_nogeo|ood_size4|4 median it to 1% 15.5 err0 median 0.3582

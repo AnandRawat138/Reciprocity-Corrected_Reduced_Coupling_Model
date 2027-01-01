@@ -1,0 +1,10 @@
+dev_K 500 train 1.9531 val err 0.4572 res 0.3062 134s
+dev_K 1000 train 1.4231 val err 0.4005 res 0.2363 262s
+dev_K 1500 train 1.3048 val err 0.3901 res 0.2336 392s
+dev_K 2000 train 1.2471 val err 0.3552 res 0.1799 523s
+dev_K 2500 train 1.1496 val err 0.3393 res 0.1665 655s
+dev_L 500 train 1.8861 val err 0.4920 res 0.3474 124s
+dev_L 1000 train 1.4605 val err 0.4207 res 0.2421 227s
+dev_L 1500 train 1.3504 val err 0.3898 res 0.2224 332s
+dev_L 2000 train 1.3030 val err 0.3700 res 0.1931 439s
+dev_L 2500 train 1.2380 val err 0.3658 res 0.1920 545s

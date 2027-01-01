@@ -1,0 +1,31 @@
+{
+ "tag": "lr_mlp_0.003",
+ "args": {
+  "model": "mlp",
+  "frac": 1,
+  "seed": 0,
+  "steps": 800,
+  "bs": 16,
+  "ex": 4,
+  "lr": 0.003,
+  "loss": "",
+  "tag": "lr_mlp_0.003",
+  "ch": 16,
+  "layers": 4,
+  "width": 64,
+  "every": 800
+ },
+ "loss": "sup",
+ "params": 270082,
+ "history": [
+  {
+   "step": 800,
+   "train": 0.9393869029052695,
+   "val_err": 0.9370060563087463,
+   "val_res": 1.0404112339019775,
+   "sec": 68.0414092540741
+  }
+ ],
+ "train_seconds": 68.0414092540741,
+ "peak_gpu_mb": 2739.62255859375
+}

@@ -1,0 +1,31 @@
+{
+ "tag": "lr_gnn_0.001",
+ "args": {
+  "model": "gnn",
+  "frac": 1,
+  "seed": 0,
+  "steps": 800,
+  "bs": 16,
+  "ex": 4,
+  "lr": 0.001,
+  "loss": "",
+  "tag": "lr_gnn_0.001",
+  "ch": 16,
+  "layers": 4,
+  "width": 64,
+  "every": 800
+ },
+ "loss": "sup",
+ "params": 111176,
+ "history": [
+  {
+   "step": 800,
+   "train": 0.8311277602316319,
+   "val_err": 0.8252620697021484,
+   "val_res": 0.6387501955032349,
+   "sec": 183.258948802948
+  }
+ ],
+ "train_seconds": 183.258948802948,
+ "peak_gpu_mb": 2918.73291015625
+}

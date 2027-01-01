@@ -1,0 +1,16 @@
+train 500 29s
+train 1000 58s
+train 1500 78s
+train 2000 99s
+train 2500 120s
+train 3000 141s
+train done 141s, dense solve 33 ms/geom, residual 4.9e-15
+val done 7s, dense solve 34 ms/geom, residual 2.2e-15
+cal done 15s, dense solve 35 ms/geom, residual 2.0e-15
+test done 14s, dense solve 35 ms/geom, residual 2.5e-15
+ood_geom done 4s, dense solve 27 ms/geom, residual 2.0e-15
+ood_freq done 5s, dense solve 34 ms/geom, residual 1.9e-15
+ood_mat done 5s, dense solve 36 ms/geom, residual 2.7e-15
+ood_exc done 10s, dense solve 35 ms/geom, residual 1.8e-15
+ood_size done 9s, dense solve 127 ms/geom, residual 1.5e-15
+ood_size4 done 13s, dense solve 615 ms/geom, residual 2.2e-15

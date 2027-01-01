@@ -1,0 +1,6 @@
+jacobi|cal_long|2 median it to 1% 26.0 err0 median 1.0331
+jacobi|cal_long|4 median it to 1% 17.5 err0 median 1.0663
+jacobi|cal_long|16 median it to 1% 7.0 err0 median 1.0713
+jacobi|cal_xl|2 median it to 1% 27.5 err0 median 1.0151
+jacobi|cal_xl|4 median it to 1% 21.0 err0 median 1.0572
+jacobi|cal_xl|16 median it to 1% 11.0 err0 median 1.0581

@@ -1,0 +1,12 @@
+dev_F 1250 train 1.7586 val err 0.6255 res 0.2227 155s
+dev_F 2500 train 1.5187 val err 0.5602 res 0.1649 309s
+dev_G 1250 train 1.6579 val err 0.5926 res 0.2098 159s
+dev_G 2500 train 1.4708 val err 0.5339 res 0.1518 312s
+dev_H 1250 train 4.0802 val err 0.6870 res 0.2399 163s
+dev_H 2500 train 1.6847 val err 0.5971 res 0.1718 319s
+jacobi  val/m2: 16it p90 26 60ms | val/m4: 10it p90 17 42ms | dev_mat/m2: 27it p90 35 108ms | dev_mat/m4: 16it p90 25 63ms | dev_size/m2: 30it p90 47 122ms | dev_size/m4: 16it p90 28 76ms | nx512/m2: 36it p90 60 139ms | nx512/m4: 23it p90 49 95ms | nx1024/m2: 64it p90 99 254ms | nx1024/m4: 31it p90 54 119ms |
+dev_D  val/m2: 5it p90 10 54ms | val/m4: 4it p90 8 57ms | dev_mat/m2: 8it p90 15 88ms | dev_mat/m4: 8it p90 13 81ms | dev_size/m2: 8it p90 15 93ms | dev_size/m4: 5it p90 13 64ms | nx512/m2: 4it p90 10 65ms | nx512/m4: 4it p90 12 69ms | nx1024/m2: 11it p90 18 168ms | nx1024/m4: 6it p90 12 105ms |
+dev_F  val/m2: 5it p90 9 66ms | val/m4: 4it p90 8 52ms | dev_mat/m2: 7it p90 14 86ms | dev_mat/m4: 8it p90 11 93ms | dev_size/m2: 8it p90 13 78ms | dev_size/m4: 3it p90 12 54ms | nx512/m2: 4it p90 7 56ms | nx512/m4: 4it p90 11 60ms | nx1024/m2: 6it p90 11 105ms | nx1024/m4: 4it p90 8 68ms |
+dev_G  val/m2: 4it p90 9 57ms | val/m4: 3it p90 7 49ms | dev_mat/m2: 6it p90 15 83ms | dev_mat/m4: 7it p90 12 89ms | dev_size/m2: 6it p90 11 72ms | dev_size/m4: 3it p90 11 53ms | nx512/m2: 3it p90 7 53ms | nx512/m4: 3it p90 10 49ms | nx1024/m2: 5it p90 8 102ms | nx1024/m4: 2it p90 5 47ms |
+dev_H  val/m2: 6it p90 10 70ms | val/m4: 5it p90 9 61ms | dev_mat/m2: 8it p90 15 97ms | dev_mat/m4: 9it p90 13 90ms | dev_size/m2: 9it p90 17 92ms | dev_size/m4: 4it p90 13 58ms | nx512/m2: 5it p90 9 75ms | nx512/m4: 4it p90 13 63ms | nx1024/m2: 12it p90 18 194ms | nx1024/m4: 5it p90 12 87ms |
+gsnso_s0  val/m2: 4it p90 6 51ms | val/m4: 3it p90 6 42ms | dev_mat/m2: 6it p90 99 79ms | dev_mat/m4: 6it p90 75 74ms | dev_size/m2: 5it p90 9 66ms | dev_size/m4: 3it p90 9 44ms | nx512/m2: 5it p90 6 62ms | nx512/m4: 4it p90 8 62ms | nx1024/m2: 14it p90 27 192ms | nx1024/m4: 8it p90 10 131ms |

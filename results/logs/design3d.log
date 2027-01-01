@@ -1,0 +1,3 @@
+start {'reduced': 152496.07787485528, 'corrected': 154731.734375, 'eta': 2240.169189453125, 'full': 155197.625, 'local': 178594.21875, 'cocg_s': 3.229252576828003, 'cocg_steps': 119, 'N': 346896}
+final {'reduced': 167094.16215384976, 'corrected': 168606.65625, 'eta': 2737.81787109375, 'full': 169014.59375, 'local': 171707.40625, 'cocg_s': 3.4517838954925537, 'cocg_steps': 116, 'N': 344736}
+library 5.0s search 25.4s for 1502 evaluations; merit gain (power) 1.19

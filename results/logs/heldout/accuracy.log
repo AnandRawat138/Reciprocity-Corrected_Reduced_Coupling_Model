@@ -1,0 +1,46 @@
+cnn15k_s0 {'test': 0.494, 'ood_geom': 0.505, 'ood_freq': 0.7, 'ood_mat': 0.704, 'ood_exc': 0.586, 'ood_size': 0.574, 'ood_size4': 0.671} {'test': 0.248, 'ood_geom': 0.231, 'ood_freq': 0.764, 'ood_mat': 0.732, 'ood_exc': 0.282, 'ood_size': 0.237, 'ood_size4': 0.269}
+wrote accuracy
+cnn_f0.1_s0 {'test': 0.696, 'ood_geom': 0.68, 'ood_freq': 0.924, 'ood_mat': 0.918, 'ood_exc': 0.704, 'ood_size': 0.743, 'ood_size4': 0.805} {'test': 0.414, 'ood_geom': 0.384, 'ood_freq': 1.473, 'ood_mat': 1.325, 'ood_exc': 0.427, 'ood_size': 0.341, 'ood_size4': 0.419}
+wrote accuracy
+cnn_f0.33_s0 {'test': 0.6, 'ood_geom': 0.594, 'ood_freq': 0.805, 'ood_mat': 0.834, 'ood_exc': 0.647, 'ood_size': 0.666, 'ood_size4': 0.751} {'test': 0.336, 'ood_geom': 0.317, 'ood_freq': 0.955, 'ood_mat': 1.146, 'ood_exc': 0.357, 'ood_size': 0.304, 'ood_size4': 0.338}
+wrote accuracy
+cnn_s0 {'test': 0.492, 'ood_geom': 0.501, 'ood_freq': 0.678, 'ood_mat': 0.681, 'ood_exc': 0.576, 'ood_size': 0.565, 'ood_size4': 0.653} {'test': 0.239, 'ood_geom': 0.233, 'ood_freq': 0.639, 'ood_mat': 0.643, 'ood_exc': 0.262, 'ood_size': 0.232, 'ood_size4': 0.263}
+wrote accuracy
+cnn_s1 {'test': 0.489, 'ood_geom': 0.497, 'ood_freq': 0.673, 'ood_mat': 0.679, 'ood_exc': 0.569, 'ood_size': 0.566, 'ood_size4': 0.65} {'test': 0.234, 'ood_geom': 0.233, 'ood_freq': 0.598, 'ood_mat': 0.6, 'ood_exc': 0.263, 'ood_size': 0.231, 'ood_size4': 0.258}
+wrote accuracy
+cnn_s2 {'test': 0.49, 'ood_geom': 0.499, 'ood_freq': 0.677, 'ood_mat': 0.685, 'ood_exc': 0.566, 'ood_size': 0.563, 'ood_size4': 0.647} {'test': 0.233, 'ood_geom': 0.232, 'ood_freq': 0.656, 'ood_mat': 0.577, 'ood_exc': 0.265, 'ood_size': 0.223, 'ood_size4': 0.245}
+wrote accuracy
+deeponet_s0 {'test': 0.812, 'ood_geom': 0.798, 'ood_freq': 0.922, 'ood_mat': 0.934, 'ood_exc': 1.004} {'test': 0.883, 'ood_geom': 0.807, 'ood_freq': 1.387, 'ood_mat': 1.395, 'ood_exc': 1.524}
+wrote accuracy
+fno15k_s0 {'test': 0.531, 'ood_geom': 0.519, 'ood_freq': 0.836, 'ood_mat': 0.852, 'ood_exc': 0.538, 'ood_size': 1.579, 'ood_size4': 1.284} {'test': 0.382, 'ood_geom': 0.304, 'ood_freq': 2.17, 'ood_mat': 2.215, 'ood_exc': 0.328, 'ood_size': 65.363, 'ood_size4': 23.041}
+wrote accuracy
+fno_s0 {'test': 0.516, 'ood_geom': 0.508, 'ood_freq': 0.745, 'ood_mat': 0.758, 'ood_exc': 0.521, 'ood_size': 1.682, 'ood_size4': 1.333} {'test': 0.297, 'ood_geom': 0.255, 'ood_freq': 1.474, 'ood_mat': 1.251, 'ood_exc': 0.291, 'ood_size': 76.953, 'ood_size4': 31.765}
+wrote accuracy
+fno_s1 {'test': 0.521, 'ood_geom': 0.514, 'ood_freq': 0.763, 'ood_mat': 0.766, 'ood_exc': 0.522, 'ood_size': 1.619, 'ood_size4': 1.297} {'test': 0.299, 'ood_geom': 0.268, 'ood_freq': 1.428, 'ood_mat': 1.38, 'ood_exc': 0.288, 'ood_size': 67.881, 'ood_size4': 25.331}
+wrote accuracy
+fno_s2 {'test': 0.514, 'ood_geom': 0.507, 'ood_freq': 0.742, 'ood_mat': 0.758, 'ood_exc': 0.511, 'ood_size': 1.649, 'ood_size4': 1.306} {'test': 0.289, 'ood_geom': 0.251, 'ood_freq': 1.322, 'ood_mat': 1.233, 'ood_exc': 0.258, 'ood_size': 72.945, 'ood_size4': 27.506}
+wrote accuracy
+gnn_s0 {'test': 0.589, 'ood_geom': 0.6, 'ood_freq': 0.718, 'ood_mat': 0.732, 'ood_exc': 0.595, 'ood_size': 0.64, 'ood_size4': 0.702} {'test': 0.277, 'ood_geom': 0.286, 'ood_freq': 0.606, 'ood_mat': 0.537, 'ood_exc': 0.287, 'ood_size': 0.239, 'ood_size4': 0.223}
+wrote accuracy
+gsnso5k_f0.1_s0 {'test': 0.554, 'ood_geom': 0.497, 'ood_freq': inf, 'ood_mat': 0.986, 'ood_exc': 0.505, 'ood_size': 13.213, 'ood_size4': 3788.31} {'test': 0.428, 'ood_geom': 0.241, 'ood_freq': nan, 'ood_mat': 18.992, 'ood_exc': 0.348, 'ood_size': 13536.931, 'ood_size4': 1909940322.14}
+wrote accuracy
+gsnso5k_f0.33_s0 {'test': 0.444, 'ood_geom': 0.415, 'ood_freq': 53.891, 'ood_mat': 1569193.01, 'ood_exc': 0.409, 'ood_size': 8.708, 'ood_size4': 2123.53} {'test': 0.149, 'ood_geom': 0.132, 'ood_freq': 1697978.252, 'ood_mat': inf, 'ood_exc': 0.121, 'ood_size': 4990.699, 'ood_size4': 114606778.212}
+wrote accuracy
+gsnso5k_s0 {'test': 0.41, 'ood_geom': 0.392, 'ood_freq': 422686575091.128, 'ood_mat': 0.957, 'ood_exc': 0.375, 'ood_size': 9.824, 'ood_size4': 2660.056} {'test': 0.124, 'ood_geom': 0.12, 'ood_freq': inf, 'ood_mat': 100.688, 'ood_exc': 0.099, 'ood_size': 3635.389, 'ood_size4': 272360658.278}
+wrote accuracy
+gsnso5k_s1 {'test': 0.409, 'ood_geom': 0.389, 'ood_freq': inf, 'ood_mat': 5.226, 'ood_exc': 0.378, 'ood_size': 8.366, 'ood_size4': 2190.626} {'test': 0.122, 'ood_geom': 0.117, 'ood_freq': nan, 'ood_mat': 14254.899, 'ood_exc': 0.1, 'ood_size': 2039.179, 'ood_size4': 147306043.246}
+wrote accuracy
+gsnso5k_s2 {'test': 0.4, 'ood_geom': 0.384, 'ood_freq': 0.786, 'ood_mat': 0.822, 'ood_exc': 0.373, 'ood_size': 7.805, 'ood_size4': 1388.527} {'test': 0.117, 'ood_geom': 0.115, 'ood_freq': 36.965, 'ood_mat': 28.022, 'ood_exc': 0.098, 'ood_size': 1490.478, 'ood_size4': 48060970.516}
+wrote accuracy
+gsnso_s0 {'test': 0.407, 'ood_geom': 0.379, 'ood_freq': 844521.363, 'ood_mat': 26143.695, 'ood_exc': 0.385, 'ood_size': 0.488, 'ood_size4': 0.581} {'test': 0.117, 'ood_geom': 0.109, 'ood_freq': inf, 'ood_mat': 573795653966.98, 'ood_exc': 0.104, 'ood_size': 0.112, 'ood_size4': 0.115}
+wrote accuracy
+gsnso_s1 {'test': 0.408, 'ood_geom': 0.379, 'ood_freq': 2255102.335, 'ood_mat': 36127.924, 'ood_exc': 0.388, 'ood_size': 0.49, 'ood_size4': 0.58} {'test': 0.119, 'ood_geom': 0.11, 'ood_freq': inf, 'ood_mat': inf, 'ood_exc': 0.105, 'ood_size': 0.113, 'ood_size4': 0.12}
+wrote accuracy
+gsnso_s2 {'test': 0.405, 'ood_geom': 0.376, 'ood_freq': 77825711.424, 'ood_mat': 81991.732, 'ood_exc': 0.382, 'ood_size': 0.486, 'ood_size4': 0.581} {'test': 0.118, 'ood_geom': 0.111, 'ood_freq': inf, 'ood_mat': 44154387040792.96, 'ood_exc': 0.103, 'ood_size': 0.112, 'ood_size4': 0.115}
+wrote accuracy
+mlp_s0 {'test': 0.933, 'ood_geom': 0.919, 'ood_freq': 0.972, 'ood_mat': 0.979, 'ood_exc': 1.012, 'ood_size': 0.982, 'ood_size4': 1.037} {'test': 1.271, 'ood_geom': 0.906, 'ood_freq': 1.665, 'ood_mat': 1.495, 'ood_exc': 4.861, 'ood_size': 2.417, 'ood_size4': 4.802}
+wrote accuracy
+pino_s0 {'test': 0.515, 'ood_geom': 0.502, 'ood_freq': 0.719, 'ood_mat': 0.734, 'ood_exc': 0.512, 'ood_size': 1.554, 'ood_size4': 1.223} {'test': 0.175, 'ood_geom': 0.174, 'ood_freq': 0.437, 'ood_mat': 0.387, 'ood_exc': 0.172, 'ood_size': 61.033, 'ood_size4': 19.122}
+wrote accuracy
+unet_s0 {'test': 0.535, 'ood_geom': 0.54, 'ood_freq': 0.682, 'ood_mat': 0.698, 'ood_exc': 0.58, 'ood_size': 0.604, 'ood_size4': 0.691} {'test': 0.295, 'ood_geom': 0.28, 'ood_freq': 0.632, 'ood_mat': 0.648, 'ood_exc': 0.304, 'ood_size': 0.285, 'ood_size4': 0.321}
+wrote accuracy

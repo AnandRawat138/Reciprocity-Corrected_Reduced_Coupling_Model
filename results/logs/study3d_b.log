@@ -1,0 +1,16 @@
+test 10 65s
+test 20 131s
+test 30 193s
+test 40 259s
+test 50 321s
+test 60 387s
+test saved
+shapes 10 69s
+shapes 20 141s
+shapes saved
+tight 10 681s
+tight 20 917s
+tight saved
+eps12 10 77s
+eps12 20 141s
+eps12 saved

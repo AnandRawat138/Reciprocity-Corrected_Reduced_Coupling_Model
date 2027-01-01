@@ -1,0 +1,8 @@
+{'case': 'a0', 'vie_res': 0.0001, 'vie_h': 0.1114, 'vie_h2': 0.0416, 'vie_h3': 0.0277, 'oems_h': 0.0264, 'oems_h2': 0.0151, 'oems_x': 0.0191, 'rom_vs_vie': 0.0001, 'rom_vs_oems': 0.0778}
+{'case': 'a1', 'vie_res': 0.0001, 'vie_h': 0.057, 'vie_h2': 0.0215, 'vie_h3': 0.0144, 'oems_h': 0.0143, 'oems_h2': 0.0035, 'oems_x': 0.0135, 'rom_vs_vie': 0.0001, 'rom_vs_oems': 0.0437}
+{'case': 'a2', 'vie_res': 0.0001, 'vie_h': 0.2718, 'vie_h2': 0.1036, 'vie_h3': 0.0691, 'oems_h': 0.0194, 'oems_h2': 0.0192, 'oems_x': 0.0326, 'rom_vs_vie': 0.0001, 'rom_vs_oems': 0.1341}
+{'case': 'a3', 'vie_res': 0.0001, 'vie_h': 0.0193, 'vie_h2': 0.0072, 'vie_h3': 0.0048, 'oems_h': 0.0153, 'oems_h2': 0.0031, 'oems_x': 0.0099, 'rom_vs_vie': 0.0, 'rom_vs_oems': 0.0196}
+{'case': 'a4', 'vie_res': 0.0001, 'vie_h': 0.0847, 'vie_h2': 0.0336, 'vie_h3': 0.0224, 'oems_h': 0.0218, 'oems_h2': 0.0063, 'oems_x': 0.0223, 'rom_vs_vie': 0.0, 'rom_vs_oems': 0.0729}
+{'case': 'a5', 'vie_res': 0.0001, 'vie_h': 0.0921, 'vie_h2': 0.0365, 'vie_h3': 0.0243, 'oems_h': 0.0145, 'oems_h2': 0.0096, 'oems_x': 0.012, 'rom_vs_vie': 0.0002, 'rom_vs_oems': 0.0609}
+{'case': 'a6', 'vie_res': 0.0001, 'vie_h': 0.0425, 'vie_h2': 0.0159, 'vie_h3': 0.0106, 'oems_h': 0.0218, 'oems_h2': 0.0069, 'oems_x': 0.012, 'rom_vs_vie': 0.0, 'rom_vs_oems': 0.0349}
+{'case': 'a7', 'vie_res': 0.0001, 'vie_h': 0.0821, 'vie_h2': 0.0321, 'vie_h3': 0.0214, 'oems_h': 0.0209, 'oems_h2': 0.005, 'oems_x': 0.0188, 'rom_vs_vie': 0.0001, 'rom_vs_oems': 0.0587}

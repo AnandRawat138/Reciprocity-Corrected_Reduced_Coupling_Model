@@ -1,0 +1,83 @@
+E:\transaction\GSNSO\.venv-openems\Lib\site-packages\h5py\__init__.py:36: UserWarning: h5py is running against HDF5 2.1.1 when it was built against 2.0.0, this may cause problems
+  _warn(("h5py is running against HDF5 {0} when it was built against {1}, "
+openEMS - fixed number of threads: 2
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version v0.37.0-rc1
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: v0.7.0-rc1
+		hdf5   -- Version: 2.1.1
+		          compiled against: HDF5 library version: 2.1.1
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_91
+		vtk -- Version: 9.3.20231030
+		       compiled against: 9.3.20231030
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 373x181x3 --> 202539 FDTD cells 
+FDTD timestep is: 8.49017e-13 s; Nyquist rate: 45 timesteps @1.3087e+10 Hz
+Excitation signal length is: 1125 timesteps (9.55145e-10s)
+Max. number of timesteps: 200000 ( --> 177.778 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:          891 || Speed:   44.9 MC/s (4.507e-03 s/TS) || Energy: ~7.51e-14 (- 0.00dB)
+[@        8s] Timestep:         1782 || Speed:   44.9 MC/s (4.513e-03 s/TS) || Energy: ~8.40e-15 (- 9.51dB)
+[@       12s] Timestep:         2695 || Speed:   45.7 MC/s (4.431e-03 s/TS) || Energy: ~1.16e-15 (-18.10dB)
+[@       16s] Timestep:         3597 || Speed:   45.6 MC/s (4.440e-03 s/TS) || Energy: ~5.36e-16 (-21.47dB)
+[@       20s] Timestep:         4510 || Speed:   45.7 MC/s (4.428e-03 s/TS) || Energy: ~4.55e-16 (-22.18dB)
+[@       24s] Timestep:         5423 || Speed:   45.8 MC/s (4.421e-03 s/TS) || Energy: ~2.48e-16 (-24.82dB)
+[@       28s] Timestep:         6255 || Speed:   41.7 MC/s (4.852e-03 s/TS) || Energy: ~2.13e-16 (-25.47dB)
+[@       32s] Timestep:         7150 || Speed:   45.3 MC/s (4.476e-03 s/TS) || Energy: ~1.39e-16 (-27.32dB)
+[@       36s] Timestep:         8063 || Speed:   46.2 MC/s (4.387e-03 s/TS) || Energy: ~7.75e-17 (-29.86dB)
+[@       40s] Timestep:         8954 || Speed:   44.9 MC/s (4.509e-03 s/TS) || Energy: ~4.84e-17 (-31.91dB)
+[@       44s] Timestep:         9845 || Speed:   44.8 MC/s (4.517e-03 s/TS) || Energy: ~2.60e-17 (-34.60dB)
+[@       48s] Timestep:        10758 || Speed:   46.1 MC/s (4.390e-03 s/TS) || Energy: ~3.30e-17 (-33.57dB)
+[@       52s] Timestep:        11649 || Speed:   45.0 MC/s (4.505e-03 s/TS) || Energy: ~1.76e-17 (-36.31dB)
+[@       56s] Timestep:        12555 || Speed:   45.8 MC/s (4.425e-03 s/TS) || Energy: ~2.35e-17 (-35.05dB)
+[@     1m00s] Timestep:        13475 || Speed:   46.1 MC/s (4.391e-03 s/TS) || Energy: ~1.10e-17 (-38.34dB)
+[@     1m04s] Timestep:        14388 || Speed:   46.1 MC/s (4.396e-03 s/TS) || Energy: ~4.93e-18 (-41.83dB)
+[@     1m08s] Timestep:        15300 || Speed:   46.1 MC/s (4.390e-03 s/TS) || Energy: ~7.85e-18 (-39.81dB)
+[@     1m12s] Timestep:        16192 || Speed:   45.1 MC/s (4.489e-03 s/TS) || Energy: ~4.12e-18 (-42.61dB)
+[@     1m16s] Timestep:        17083 || Speed:   44.8 MC/s (4.524e-03 s/TS) || Energy: ~3.19e-18 (-43.72dB)
+[@     1m20s] Timestep:        18000 || Speed:   46.3 MC/s (4.376e-03 s/TS) || Energy: ~2.00e-18 (-45.75dB)
+[@     1m24s] Timestep:        18909 || Speed:   46.0 MC/s (4.403e-03 s/TS) || Energy: ~1.86e-18 (-46.07dB)
+[@     1m28s] Timestep:        19833 || Speed:   46.5 MC/s (4.357e-03 s/TS) || Energy: ~1.50e-18 (-47.01dB)
+[@     1m32s] Timestep:        20745 || Speed:   45.8 MC/s (4.426e-03 s/TS) || Energy: ~6.32e-19 (-50.75dB)
+[@     1m36s] Timestep:        21648 || Speed:   45.7 MC/s (4.436e-03 s/TS) || Energy: ~7.28e-19 (-50.14dB)
+[@     1m40s] Timestep:        22539 || Speed:   45.0 MC/s (4.501e-03 s/TS) || Energy: ~4.05e-19 (-52.68dB)
+[@     1m44s] Timestep:        23452 || Speed:   45.9 MC/s (4.408e-03 s/TS) || Energy: ~4.04e-19 (-52.69dB)
+[@     1m48s] Timestep:        24354 || Speed:   45.6 MC/s (4.444e-03 s/TS) || Energy: ~1.77e-19 (-56.29dB)
+[@     1m52s] Timestep:        25278 || Speed:   46.6 MC/s (4.349e-03 s/TS) || Energy: ~1.75e-19 (-56.34dB)
+[@     1m56s] Timestep:        26180 || Speed:   45.3 MC/s (4.470e-03 s/TS) || Energy: ~1.25e-19 (-57.79dB)
+[@     2m00s] Timestep:        27071 || Speed:   45.0 MC/s (4.504e-03 s/TS) || Energy: ~1.43e-19 (-57.22dB)
+[@     2m04s] Timestep:        27973 || Speed:   45.3 MC/s (4.476e-03 s/TS) || Energy: ~4.57e-20 (-62.16dB)
+Time for 27973 iterations with 202539.00 cells : 124.61 sec
+Speed: 45.47 MCells/s 
+openEMS - fixed number of threads: 2
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version v0.37.0-rc1
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: v0.7.0-rc1
+		hdf5   -- Version: 2.1.1
+		          compiled against: HDF5 library version: 2.1.1
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_91
+		vtk -- Version: 9.3.20231030
+		       compiled against: 9.3.20231030
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 373x181x3 --> 202539.00 FDTD cells 
+FDTD timestep is: 0.00 s; Nyquist rate: 45 timesteps @13087023565.00 Hz
+Excitation signal length is: 1125 timesteps (0.00s)
+Max. number of timesteps: 200000 ( --> 177.78 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:          869 || Speed:   43.5 MC/s (4.657e-03 s/TS) || Energy: ~4.80e-14 (- 0.00dB)
+[@        8s] Timestep:         1716 || Speed:   42.8 MC/s (4.732e-03 s/TS) || Energy: ~5.75e-26 (-119.21dB)
+Time for 1716 iterations with 202539.00 cells : 8.06 sec
+Speed: 43.15 MCells/s 

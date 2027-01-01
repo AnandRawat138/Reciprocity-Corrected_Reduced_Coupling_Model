@@ -1,0 +1,18 @@
+geom09 {'op_vs_oe': 0.1178, 'gs_vs_oe': 0.0036, 'vie_vs_oe': 0.0035, 'op_vs_vie': 0.1193, 'gs_vs_vie': 0.0004, 'iters': 2.7083, 'fallback': 0.0}
+geom10 {'op_vs_oe': 0.0379, 'gs_vs_oe': 0.004, 'vie_vs_oe': 0.004, 'op_vs_vie': 0.0372, 'gs_vs_vie': 0.0001, 'iters': 1.75, 'fallback': 0.0}
+geom11 {'op_vs_oe': 0.16, 'gs_vs_oe': 0.0142, 'vie_vs_oe': 0.0142, 'op_vs_vie': 0.1611, 'gs_vs_vie': 0.0008, 'iters': 3.0417, 'fallback': 0.0}
+geom12 {'op_vs_oe': 0.2728, 'gs_vs_oe': 0.0403, 'vie_vs_oe': 0.0402, 'op_vs_vie': 0.2746, 'gs_vs_vie': 0.0007, 'iters': 3.875, 'fallback': 0.0}
+geom13 {'op_vs_oe': 0.5468, 'gs_vs_oe': 0.1279, 'vie_vs_oe': 0.128, 'op_vs_vie': 0.5228, 'gs_vs_vie': 0.0005, 'iters': 4.5833, 'fallback': 0.0}
+id00 {'op_vs_oe': 0.2395, 'gs_vs_oe': 0.0357, 'vie_vs_oe': 0.0357, 'op_vs_vie': 0.2211, 'gs_vs_vie': 0.0005, 'iters': 2.9583, 'fallback': 0.0}
+id01 {'op_vs_oe': 0.5418, 'gs_vs_oe': 0.0529, 'vie_vs_oe': 0.0528, 'op_vs_vie': 0.5465, 'gs_vs_vie': 0.001, 'iters': 4.875, 'fallback': 0.0}
+id02 {'op_vs_oe': 0.1277, 'gs_vs_oe': 0.0068, 'vie_vs_oe': 0.0067, 'op_vs_vie': 0.1256, 'gs_vs_vie': 0.0007, 'iters': 2.9167, 'fallback': 0.0}
+id03 {'op_vs_oe': 0.0838, 'gs_vs_oe': 0.0128, 'vie_vs_oe': 0.0128, 'op_vs_vie': 0.0795, 'gs_vs_vie': 0.0001, 'iters': 2.0, 'fallback': 0.0}
+id04 {'op_vs_oe': 0.1622, 'gs_vs_oe': 0.017, 'vie_vs_oe': 0.0167, 'op_vs_vie': 0.1604, 'gs_vs_vie': 0.0015, 'iters': 3.4583, 'fallback': 0.0}
+id05 {'op_vs_oe': 0.0878, 'gs_vs_oe': 0.0075, 'vie_vs_oe': 0.0073, 'op_vs_vie': 0.0882, 'gs_vs_vie': 0.0007, 'iters': 2.875, 'fallback': 0.0}
+id06 {'op_vs_oe': 0.3402, 'gs_vs_oe': 0.0076, 'vie_vs_oe': 0.0076, 'op_vs_vie': 0.3403, 'gs_vs_vie': 0.0009, 'iters': 3.25, 'fallback': 0.0}
+id07 {'op_vs_oe': 0.104, 'gs_vs_oe': 0.0067, 'vie_vs_oe': 0.0067, 'op_vs_vie': 0.1037, 'gs_vs_vie': 0.0001, 'iters': 2.125, 'fallback': 0.0}
+id08 {'op_vs_oe': 0.3817, 'gs_vs_oe': 0.1149, 'vie_vs_oe': 0.1162, 'op_vs_vie': 0.3674, 'gs_vs_vie': 0.0075, 'iters': 5.6667, 'fallback': 0.0}
+sweep0 {'op_vs_oe': 0.2263, 'gs_vs_oe': 0.0829, 'vie_vs_oe': 0.0834, 'op_vs_vie': 0.2098, 'gs_vs_vie': 0.0021, 'iters': 3.372, 'fallback': 0.0}
+sweep1 {'op_vs_oe': 0.164, 'gs_vs_oe': 0.0423, 'vie_vs_oe': 0.0423, 'op_vs_vie': 0.1525, 'gs_vs_vie': 0.0032, 'iters': 4.7429, 'fallback': 0.001}
+sweep2 {'op_vs_oe': 0.1106, 'gs_vs_oe': 0.0364, 'vie_vs_oe': 0.0364, 'op_vs_vie': 0.1096, 'gs_vs_vie': 0.0029, 'iters': 3.6433, 'fallback': 0.001}
+wrote openems_gsnso

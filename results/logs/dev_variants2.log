@@ -1,0 +1,14 @@
+dev_D 500 train 2.4213 val err 0.8001 res 0.4593 66s
+dev_D 1000 train 2.2852 val err 0.6814 res 0.3023 124s
+dev_D 1500 train 1.9126 val err 0.6304 res 0.2174 184s
+dev_D 2000 train 1.6858 val err 0.5956 res 0.2007 245s
+dev_D 2500 train 1.6383 val err 0.5758 res 0.1743 305s
+dev_E 500 train 2.6530 val err 0.7609 res 0.3470 103s
+dev_E 1000 train 1.9496 val err 0.6526 res 0.2576 201s
+dev_E 1500 train 1.8039 val err 0.5982 res 0.2133 299s
+dev_E 2000 train 1.6075 val err 0.5634 res 0.1785 397s
+dev_E 2500 train 1.5740 val err 0.5453 res 0.1554 495s
+jacobi  val/m2: 16it p90 26 53ms | val/m4: 10it p90 17 43ms | dev_mat/m2: 27it p90 35 92ms | dev_mat/m4: 16it p90 25 59ms | dev_size/m2: 30it p90 47 112ms | dev_size/m4: 16it p90 28 62ms | nx512/m2: 36it p90 60 137ms | nx512/m4: 22it p90 49 81ms | nx1024/m2: 64it p90 99 239ms | nx1024/m4: 31it p90 54 99ms |
+dev_A  val/m2: 4it p90 8 51ms | val/m4: 4it p90 6 45ms | dev_mat/m2: 6it p90 13 67ms | dev_mat/m4: 7it p90 11 65ms | dev_size/m2: 6it p90 12 68ms | dev_size/m4: 3it p90 11 60ms | nx512/m2: 8it p90 10 92ms | nx512/m4: 5it p90 11 68ms | nx1024/m2: 99it p90 99 797ms | nx1024/m4: 18it p90 99 301ms |
+dev_D  val/m2: 5it p90 10 54ms | val/m4: 4it p90 8 47ms | dev_mat/m2: 8it p90 15 75ms | dev_mat/m4: 8it p90 13 75ms | dev_size/m2: 8it p90 15 76ms | dev_size/m4: 5it p90 13 50ms | nx512/m2: 4it p90 10 60ms | nx512/m4: 4it p90 12 69ms | nx1024/m2: 10it p90 18 227ms | nx1024/m4: 6it p90 12 154ms |
+dev_E  val/m2: 4it p90 9 59ms | val/m4: 4it p90 7 54ms | dev_mat/m2: 8it p90 15 78ms | dev_mat/m4: 7it p90 12 86ms | dev_size/m2: 8it p90 13 81ms | dev_size/m4: 4it p90 11 55ms | nx512/m2: 4it p90 8 80ms | nx512/m4: 4it p90 10 61ms | nx1024/m2: 11it p90 16 171ms | nx1024/m4: 6it p90 9 129ms |

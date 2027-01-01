@@ -1,0 +1,22 @@
+LR {'gsnso': 0.003, 'gsnso_scores': {0.001: 0.5981390476226807, 0.003: 0.5653906464576721}, 'mlp': 0.003, 'mlp_scores': {0.001: 0.9431709051132202, 0.003: 0.9370060563087463}, 'cnn': 0.003, 'cnn_scores': {0.001: 0.6388354897499084, 0.003: 0.6025968790054321}, 'unet': 0.003, 'unet_scores': {0.001: 0.610396146774292, 0.003: 0.6068846583366394}, 'fno': 0.003, 'fno_scores': {0.001: 0.748383104801178, 0.003: 0.6607280373573303}, 'deeponet': 0.003, 'deeponet_scores': {0.001: 0.8646928071975708, 0.003: 0.8198901414871216}, 'gnn': 0.003, 'gnn_scores': {0.001: 0.8252620697021484, 0.003: 0.7437781691551208}, 'pino': 0.003}
+pino_s0 3000 train 0.5302 val err 0.5372 res 0.2429 1591s
+pino_s0 4000 train 0.4907 val err 0.5243 res 0.2335 1689s
+pino_s0 5000 train 0.4807 val err 0.5193 res 0.2251 1790s
+gsnso_s0 1000 train 2.3038 val err 0.6990 res 0.2840 125s
+gsnso_s0 2000 train 1.9231 val err 0.6606 res 0.2645 243s
+gsnso_s0 3000 train 2.3798 val err 0.6331 res 0.2745 363s
+gsnso_s0 4000 train 1.7858 val err 0.6120 res 0.2630 484s
+gsnso_s0 5000 train 1.7444 val err 0.5838 res 0.2727 606s
+gsnso_s0 6000 train 1.6322 val err 0.5770 res 0.2130 726s
+gsnso_s0 7000 train 1.5813 val err 0.5565 res 0.2133 847s
+gsnso_s0 8000 train 1.5274 val err 0.5356 res 0.2224 967s
+gsnso_s0 9000 train 1.5365 val err 0.5155 res 0.2001 1087s
+gsnso_s0 10000 train 1.4754 val err 0.5037 res 0.1624 1210s
+gsnso_s0 11000 train 1.4204 val err 0.4980 res 0.1950 1331s
+gsnso_s0 12000 train 1.3139 val err 0.4789 res 0.1476 1452s
+gsnso_s0 13000 train 1.3085 val err 0.4683 res 0.1472 1573s
+gsnso_s0 14000 train 1.3063 val err 0.4638 res 0.1375 1694s
+gsnso_s0 15000 train 1.2491 val err 0.4599 res 0.1439 1814s
+cnn15k_s0 1000 train 0.6196 val err 0.6263 res 0.4704 188s
+cnn15k_s0 2000 train 0.5485 val err 0.6085 res 0.3942 374s
+cnn15k_s0 3000 train 0.4886 val err 0.5369 res 0.4699 513s

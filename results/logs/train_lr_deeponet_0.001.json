@@ -1,0 +1,31 @@
+{
+ "tag": "lr_deeponet_0.001",
+ "args": {
+  "model": "deeponet",
+  "frac": 1,
+  "seed": 0,
+  "steps": 800,
+  "bs": 16,
+  "ex": 4,
+  "lr": 0.001,
+  "loss": "",
+  "tag": "lr_deeponet_0.001",
+  "ch": 16,
+  "layers": 4,
+  "width": 64,
+  "every": 800
+ },
+ "loss": "sup",
+ "params": 2974320,
+ "history": [
+  {
+   "step": 800,
+   "train": 0.8702577399791702,
+   "val_err": 0.8646928071975708,
+   "val_res": 0.7797116041183472,
+   "sec": 13.384668827056885
+  }
+ ],
+ "train_seconds": 13.384668827056885,
+ "peak_gpu_mb": 1081.74560546875
+}

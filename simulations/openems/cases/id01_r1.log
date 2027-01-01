@@ -1,0 +1,61 @@
+E:\transaction\GSNSO\.venv-openems\Lib\site-packages\h5py\__init__.py:36: UserWarning: h5py is running against HDF5 2.1.1 when it was built against 2.0.0, this may cause problems
+  _warn(("h5py is running against HDF5 {0} when it was built against {1}, "
+openEMS - fixed number of threads: 2
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version v0.37.0-rc1
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: v0.7.0-rc1
+		hdf5   -- Version: 2.1.1
+		          compiled against: HDF5 library version: 2.1.1
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_91
+		vtk -- Version: 9.3.20231030
+		       compiled against: 9.3.20231030
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 197x101x3 --> 59691 FDTD cells 
+FDTD timestep is: 1.69803e-12 s; Nyquist rate: 22 timesteps @1.33845e+10 Hz
+Excitation signal length is: 563 timesteps (9.55994e-10s)
+Max. number of timesteps: 200000 ( --> 355.24 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:         1820 || Speed:   27.1 MC/s (2.200e-03 s/TS) || Energy: ~6.98e-16 (-13.58dB)
+[@        8s] Timestep:         3635 || Speed:   27.1 MC/s (2.206e-03 s/TS) || Energy: ~1.67e-16 (-19.80dB)
+[@       12s] Timestep:         5445 || Speed:   26.9 MC/s (2.215e-03 s/TS) || Energy: ~2.58e-17 (-27.91dB)
+[@       16s] Timestep:         7250 || Speed:   26.9 MC/s (2.222e-03 s/TS) || Energy: ~9.74e-18 (-32.13dB)
+[@       20s] Timestep:         9210 || Speed:   29.2 MC/s (2.045e-03 s/TS) || Energy: ~1.22e-18 (-41.15dB)
+[@       24s] Timestep:        11210 || Speed:   29.8 MC/s (2.002e-03 s/TS) || Energy: ~5.28e-19 (-44.79dB)
+[@       28s] Timestep:        13260 || Speed:   30.6 MC/s (1.954e-03 s/TS) || Energy: ~8.53e-20 (-52.71dB)
+[@       32s] Timestep:        15334 || Speed:   30.9 MC/s (1.931e-03 s/TS) || Energy: ~4.00e-20 (-56.00dB)
+[@       36s] Timestep:        17405 || Speed:   30.9 MC/s (1.933e-03 s/TS) || Energy: ~1.75e-20 (-59.58dB)
+[@       40s] Timestep:        19465 || Speed:   30.7 MC/s (1.943e-03 s/TS) || Energy: ~5.07e-21 (-64.97dB)
+Time for 19465 iterations with 59691.00 cells : 40.06 sec
+Speed: 29.01 MCells/s 
+openEMS - fixed number of threads: 2
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version v0.37.0-rc1
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: v0.7.0-rc1
+		hdf5   -- Version: 2.1.1
+		          compiled against: HDF5 library version: 2.1.1
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_91
+		vtk -- Version: 9.3.20231030
+		       compiled against: 9.3.20231030
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 197x101x3 --> 59691.00 FDTD cells 
+FDTD timestep is: 0.00 s; Nyquist rate: 22 timesteps @13384455918.00 Hz
+Excitation signal length is: 563 timesteps (0.00s)
+Max. number of timesteps: 200000 ( --> 355.24 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:         1965 || Speed:   29.3 MC/s (2.040e-03 s/TS) || Energy: ~2.05e-27 (-129.07dB)
+Time for 1965 iterations with 59691.00 cells : 4.01 sec
+Speed: 29.25 MCells/s 

@@ -1,0 +1,31 @@
+{
+ "tag": "lr_unet_0.003",
+ "args": {
+  "model": "unet",
+  "frac": 1,
+  "seed": 0,
+  "steps": 800,
+  "bs": 16,
+  "ex": 4,
+  "lr": 0.003,
+  "loss": "",
+  "tag": "lr_unet_0.003",
+  "ch": 16,
+  "layers": 4,
+  "width": 64,
+  "every": 800
+ },
+ "loss": "sup",
+ "params": 3449762,
+ "history": [
+  {
+   "step": 800,
+   "train": 0.6159898791618803,
+   "val_err": 0.6068846583366394,
+   "val_res": 0.47277238965034485,
+   "sec": 258.9849705696106
+  }
+ ],
+ "train_seconds": 258.9849705696106,
+ "peak_gpu_mb": 2435.9423828125
+}

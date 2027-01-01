@@ -1,0 +1,47 @@
+calibration {'q8': 4.786, 'q16': 1.0, 'q32': 1.0, 'q64': 1.0, 'qc': 0.881, 'qce': 53.073}
+
+test n 60 N 156540 isolated error 0.98 worst ref residual 3e-05
+  r  8 plain med/90/max 0.4378 1.0561 16.2983 | corrected 0.15416 0.89344 497.7629 | eta/true 5-50-95% [0.71 1.01 2.05] | tau 1%: steps 3.75 none 0% wrong 3% cover 0.90
+  r 16 plain med/90/max 0.0546 0.1625 0.6724 | corrected 0.00460 0.02633 0.1529 | eta/true 5-50-95% [0.92 1.   1.1 ] | tau 1%: steps 1.07 none 0% wrong 0% cover 0.98
+  r 32 plain med/90/max 0.0109 0.0532 0.1622 | corrected 0.00057 0.00323 0.0552 | eta/true 5-50-95% [0.95 0.99 1.07] | tau 1%: steps 0.60 none 43% wrong 0% cover 1.00
+  r 64 plain med/90/max 0.0007 0.0022 0.0044 | corrected 0.00001 0.00005 0.0003 | eta/true 5-50-95% [0.96 0.99 1.02] | tau 1%: steps 0.00 none 100% wrong 0% cover 1.00
+  cocg_res: steps 30.5 wrong 0% truly reached 16.3
+  cocg_eta: steps 28.1 wrong 2% truly reached 16.3
+
+shapes n 24 N 117720 isolated error 1.03 worst ref residual 3e-05
+  r  8 plain med/90/max 0.3811 0.8602 1.0726 | corrected 0.07144 0.24002 0.7098 | eta/true 5-50-95% [0.85 1.01 1.25] | tau 1%: steps 2.46 none 0% wrong 0% cover 1.00
+  r 16 plain med/90/max 0.0620 0.1793 0.2603 | corrected 0.00226 0.00639 0.0295 | eta/true 5-50-95% [0.96 0.99 1.04] | tau 1%: steps 0.96 none 4% wrong 0% cover 1.00
+  r 32 plain med/90/max 0.0055 0.0203 0.0360 | corrected 0.00021 0.00067 0.0009 | eta/true 5-50-95% [0.95 0.99 1.  ] | tau 1%: steps 0.38 none 62% wrong 0% cover 1.00
+  r 64 plain med/90/max 0.0003 0.0010 0.0021 | corrected 0.00001 0.00003 0.0003 | eta/true 5-50-95% [0.97 1.   1.06] | tau 1%: steps 0.00 none 100% wrong 0% cover 1.00
+  cocg_res: steps 21.3 wrong 0% truly reached 11.8
+  cocg_eta: steps 20.4 wrong 4% truly reached 11.5
+
+tight n 24 N 352665 isolated error 1.16 worst ref residual 3e-04
+  r  8 plain med/90/max 1.5176 5.2337 8.5874 | corrected 2.90986 13.76563 77.2482 | eta/true 5-50-95% [0.14 0.77 2.27] | tau 1%: steps 26.83 none 0% wrong 67% cover 0.04
+  r 16 plain med/90/max 0.6369 2.2250 29.8740 | corrected 0.37517 4.97611 134.2001 | eta/true 5-50-95% [0.27 1.15 1.64] | tau 1%: steps 7.08 none 0% wrong 25% cover 0.25
+  r 32 plain med/90/max 0.1964 0.5293 1.5075 | corrected 0.04433 0.19775 7.2004 | eta/true 5-50-95% [0.76 0.9  1.19] | tau 1%: steps 1.83 none 0% wrong 0% cover 0.58
+  r 64 plain med/90/max 0.0318 0.0541 0.1055 | corrected 0.00755 0.02028 0.0388 | eta/true 5-50-95% [0.84 0.94 1.19] | tau 1%: steps 1.17 none 0% wrong 0% cover 0.88
+  cocg_res: steps 113.4 wrong 12% truly reached 70.3
+  cocg_eta: steps 89.5 wrong 21% truly reached 69.5
+
+eps12 n 24 N 154695 isolated error 0.81 worst ref residual 3e-05
+  r  8 plain med/90/max 0.3752 0.5520 0.6591 | corrected 0.17890 0.49474 0.7242 | eta/true 5-50-95% [0.71 0.97 1.36] | tau 1%: steps 3.83 none 0% wrong 0% cover 1.00
+  r 16 plain med/90/max 0.0653 0.1470 0.3097 | corrected 0.00687 0.02230 0.1329 | eta/true 5-50-95% [0.92 1.01 1.14] | tau 1%: steps 1.08 none 0% wrong 0% cover 1.00
+  r 32 plain med/90/max 0.0080 0.0270 0.0387 | corrected 0.00039 0.00122 0.0025 | eta/true 5-50-95% [0.94 0.99 1.04] | tau 1%: steps 0.33 none 67% wrong 0% cover 1.00
+  r 64 plain med/90/max 0.0012 0.0024 0.0032 | corrected 0.00003 0.00008 0.0002 | eta/true 5-50-95% [0.93 0.98 1.01] | tau 1%: steps 0.00 none 100% wrong 0% cover 1.00
+  cocg_res: steps 67.1 wrong 0% truly reached 46.6
+  cocg_eta: steps 62.3 wrong 12% truly reached 46.7
+
+freq n 24 N 157590 isolated error 0.85 worst ref residual 3e-05
+  r  8 plain med/90/max 1.2271 6.0168 13.8706 | corrected 1.73943 41.26526 467.6681 | eta/true 5-50-95% [0.1  0.97 1.47] | tau 1%: steps 15.04 none 0% wrong 38% cover 0.17
+  r 16 plain med/90/max 0.8247 3.0930 5.4693 | corrected 0.42131 5.04520 92.2851 | eta/true 5-50-95% [0.32 1.06 2.09] | tau 1%: steps 5.00 none 0% wrong 17% cover 0.42
+  r 32 plain med/90/max 0.0661 0.1800 0.2049 | corrected 0.00639 0.01870 0.0303 | eta/true 5-50-95% [0.9  0.99 1.13] | tau 1%: steps 1.00 none 4% wrong 0% cover 1.00
+  r 64 plain med/90/max 0.0059 0.0157 0.0282 | corrected 0.00013 0.00050 0.0008 | eta/true 5-50-95% [0.97 1.   1.02] | tau 1%: steps 0.29 none 71% wrong 0% cover 1.00
+  cocg_res: steps 31.7 wrong 0% truly reached 15.8
+  cocg_eta: steps 28.4 wrong 0% truly reached 15.5
+
+size16 n 16 N 643275 isolated error 1.05 worst ref residual 3e-05
+  r 16 plain med/90/max 0.1057 0.1939 0.2512 | corrected 0.00742 0.03249 0.0630 | eta/true 5-50-95% [0.91 0.99 1.06] | tau 1%: steps 1.19 none 0% wrong 0% cover 1.00
+  r 32 plain med/90/max 0.0117 0.0426 0.2133 | corrected 0.00060 0.00357 0.0716 | eta/true 5-50-95% [0.94 1.   1.1 ] | tau 1%: steps 0.62 none 44% wrong 0% cover 0.94
+  cocg_res: steps 85.4 wrong 6% truly reached 54.5
+  cocg_eta: steps 80.0 wrong 6% truly reached 56.1
